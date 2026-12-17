@@ -1,0 +1,16 @@
+# Research index
+
+[← VLA Policies](../)
+
+| ID | Question | Evidence | Date |
+| --- | --- | --- | --- |
+| [VLA-POLICIES-01A](01a-so101-task-mix/) | How much must the task mix change to reverse a policy comparison on the SO-101? | Exploratory reanalysis of three preprints | 2026-12-17 |
+
+## Adding a study
+
+Use one folder per study with a short, stable name. Add a row above and link to the folder so that GitHub opens its README.
+
+- State the question, date, evidence type and main finding. Mark proposed tests separately from measured results.
+- Cite source versions and exact tables. Include shareable inputs with units, denominators and any reconstruction steps.
+- Explain the assumptions, uncertainty and limits of the comparison. For quantitative work, include a command to reproduce the result and the expected output.
+- Keep corrections traceable in Git. For a fixed citation, use a link to the specific commit.
