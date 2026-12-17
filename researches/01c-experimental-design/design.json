@@ -1,0 +1,80 @@
+{
+  "study": "VLA-POLICIES-01C",
+  "status": "synthetic_only_for_review",
+  "as_of": "2026-12-17",
+  "upstream": {
+    "repository": "OpenRGD/openrgd.org",
+    "revision": "6d8ad97207d182f36dda8f9a6d361c3ce07adbcc",
+    "protocol_blob": "f0a1d51bec634279b06bda876d4e899b79b30ef4",
+    "evidence_blob": "60c18cbd5673f95973193299ba60cc549e64f286",
+    "protocol_id": "OPENRGD-SO101-EVAL-V1",
+    "schema_version": "1.0.0",
+    "task_id": "so101-object-transfer-v1",
+    "comparison": "SO101-X103",
+    "conditions": [
+      "act-autonomous",
+      "smolvla-sync"
+    ],
+    "matched_trials_per_condition_minimum": 20,
+    "join_key": [
+      "run_id",
+      "condition_id",
+      "trial_id"
+    ],
+    "failure_codes": [
+      "GRASP_MISS",
+      "OBJECT_DROP",
+      "OFF_TARGET",
+      "LIMIT_OR_WORKSPACE",
+      "PERCEPTION_OR_OCCLUSION",
+      "ACTION_STALENESS",
+      "CONTROLLER_MISMATCH",
+      "TIMING_OR_DROPPED_FRAMES",
+      "OPERATOR_ABORT",
+      "SAFETY_ABORT",
+      "TIMEOUT",
+      "OTHER"
+    ]
+  },
+  "illustration": {
+    "seed": 170126,
+    "independent_sessions": 5,
+    "poses": {
+      "center": [
+        "C1",
+        "C2"
+      ],
+      "lateral": [
+        "L1",
+        "L2"
+      ]
+    },
+    "lateral_share_percent": [
+      20,
+      80
+    ],
+    "margin_pp": 5,
+    "joint_confidence_percent": 95,
+    "interval_width_pp": 20
+  },
+  "before_any_physical_comparison": {
+    "time_limit_s": null,
+    "robot_and_calibration": null,
+    "cameras_and_visibility": null,
+    "object_destination_and_setup": null,
+    "start_geometry_and_tolerances": null,
+    "reset_verification": null,
+    "session_independence_basis": null,
+    "session_count": null,
+    "order_seed": null,
+    "checkpoints_and_training_recipe": null,
+    "held_out_data_split": null,
+    "execution_versions_and_timing": null,
+    "motion_criterion_window_and_evidence": null,
+    "workload_range_and_justification": null,
+    "margin_and_justification": null,
+    "precision_target_and_resources": null,
+    "abort_rules_and_supervised_preflight": null,
+    "analysis_review_and_frozen_revision": null
+  }
+}

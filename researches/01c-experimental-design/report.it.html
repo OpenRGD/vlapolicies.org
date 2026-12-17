@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLA Policies · Bastano 20 prove? · Quaderno 01C</title>
+<style>
+
+
+:root{--ink:#172e35;--dim:#4d6265;--deep:#11363b;--green:#00695c;--orange:#ab4326;--line:#cbd6d1;--bg:#f4f4ee;--paper:#fffefa;--mono:ui-monospace,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1080px,91vw);margin:auto}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid var(--ink)}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{color:var(--orange)}
+.brand{display:flex;align-items:center;gap:10px;font-size:19px;letter-spacing:-.7px;font-weight:700}
+.mark{width:26px;height:26px;display:inline-grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:3px;transform:skew(-12deg)}
+.mark i{height:60%;background:var(--green)}.mark i:nth-child(2){height:100%}.mark i:last-child{height:80%;background:var(--orange)}
+.mono,.num,.tag,small{font:600 11px/1.4 var(--mono);letter-spacing:1.04px;text-transform:uppercase}
+.tag,.num{color:var(--green)}
+.hero{padding:38px 0 30px;display:grid;grid-template-columns:1.45fr 1fr;gap:35px;align-items:end}
+h1,h2,.big{font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0;line-height:1.04;letter-spacing:-.04em}
+h1{font-size:clamp(39px,5vw,63px);margin-top:11px;text-wrap:balance}
+h2{font-size:clamp(29px,3.8vw,41px);line-height:1.13}
+h3{font-size:20px;letter-spacing:-.04em;line-height:1.22;margin:0 0 9px}
+p{margin:0 0 .75em}p:last-child{margin-bottom:0}
+.lede{font-size:18px;line-height:1.48}
+.muted,.footnote,.note{color:var(--dim);font-size:14px;line-height:1.55}
+section{margin-bottom:36px}
+.paper{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.intro{padding:20px 26px;background:var(--deep);color:#fff}
+.intro a,.intro .mono{color:#c4e7d9}
+.intro h3{margin:4px 0 0;font-size:23px}
+.layout{display:grid;grid-template-columns:1fr 1.15fr}
+.side,.figure,.pad{padding:25px 26px}
+.side{border-right:1px solid var(--line)}
+.label{font-weight:bold;font-size:16px}
+#percent{font:600 24px/1.1 var(--mono);color:var(--green)}
+input[type=range]{width:100%;margin:12px 0 1px;accent-color:var(--green);height:24px;cursor:pointer}
+button{color:var(--ink);background:transparent;cursor:pointer;font:600 13px/1.25 Arial,sans-serif;border:1px solid #aebfb7;border-radius:4px;padding:8px 11px}
+button:hover,button[aria-pressed=true]{color:#fff;background:var(--deep);border-color:var(--deep)}
+:focus-visible{outline:3px solid #b96616;outline-offset:3px}
+.buttons{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0 16px}
+.results{padding:15px 0 2px;border-top:1px solid var(--line);display:flex;gap:32px}
+.big{font-size:clamp(32px,3.5vw,44px);line-height:1.13}
+.green{color:var(--green)}.red{color:var(--orange)}.bold{font-weight:bold}
+.verdict{margin-top:10px;font-size:15px}
+.figure{align-self:center}
+svg{display:block;width:100%;height:auto;font-family:Arial,sans-serif}
+.figure .footnote{margin:4px 0 0}
+.note{padding:16px 26px;background:#e8f1ec;border-top:1px solid var(--line);color:#244d49}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:15px 26px;font-size:14px;font-weight:700}summary::marker{color:var(--green)}
+.dcontent{padding:0 26px 23px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.35;table-layout:auto}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:9px 5px}
+th{font-size:12px;color:var(--dim)}th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}
+tbody tr:last-child td{border-bottom:none}
+tfoot{font-weight:700}
+td{text-wrap:pretty}
+.tbl{margin:12px 0}
+.sep{border-top:1px solid #9aaba7;padding-top:24px}
+.num{margin:0 0 8px;display:block}
+.duo,.trio{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.trio{grid-template-columns:repeat(3,1fr)}
+.duo .paper,.trio>div{padding:22px}
+
+
+#figure{max-width:570px;margin:0 auto 10px}
+h1{font-size:clamp(40px,5vw,63px)}.hero{align-items:center}.hero>div,.layout>*,.duo>*,.trio>*,.meter>*{min-width:0}
+h2{max-width:22em;text-wrap:pretty}h3{margin:0 0 10px}.intro h3{margin:0}
+.synth{background:#f7e6cf;border:1px solid #e4c49f;border-radius:4px;padding:5px 9px;color:#703914;letter-spacing:.7px;font:600 11px/1.35 var(--mono);text-transform:uppercase}
+a{text-decoration-thickness:1px}.small{font-size:13px}.lede{margin-top:12px}
+.side{padding-top:18px}.figure{padding-top:18px}.figure p{margin:0}.axislabels,.meter{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.axislabels{color:var(--dim);font-size:13px}.meter .big{font-size:33px;flex-shrink:0}.legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:8px 0}
+.legend i{display:inline-block;vertical-align:middle;width:19px;margin-right:6px;border-bottom:3px solid var(--green)}
+.legend .zone{height:12px;background:#d3e6e3;border:1px solid #7eaaa3}
+.results{margin-top:13px;gap:15px;justify-content:space-between}
+.results b{display:block;font-size:14px}.results .big{margin:3px 0 0;font-size:clamp(30px,3.8vw,40px)}
+.selection{background:#eef1e8;padding:12px 14px;border-radius:5px;font-size:14px}.selection strong{display:block;font-size:16px}
+#gap{white-space:nowrap}#band{font-weight:bold}.footnote{margin-top:8px}.pairdata {margin:14px 0}
+.money{display:flex;justify-content:space-between;gap:14px;margin:6px 0 10px;border-block:1px solid var(--line);padding:13px 0}
+.money span{display:block;color:var(--dim);font-size:13px}.money strong{font:400 30px Georgia,serif;letter-spacing:-.03em}
+select{appearance:auto;width:100%;margin-top:6px;border:1px solid #77928c;border-radius:5px;padding:11px 6px;font:600 15px Arial,sans-serif;background:var(--paper);color:var(--ink)}
+.rules{font-size:14px;line-height:1.55}.rules p{margin-bottom:9px}#assume{min-height:3em;margin:10px 0 14px}
+#cells{display:grid;gap:1px}.brow{display:grid;grid-template-columns:52px minmax(0,1fr) 63px;gap:9px;padding:7px 8px;align-items:center;border:1px solid transparent;border-radius:4px;width:100%;font:13px var(--mono);text-align:right}
+.brow:hover,.brow[aria-pressed=true]{color:var(--ink);background:#e8f1ec;border-color:#aecbc6}.brow[aria-pressed=true]{border-color:var(--green);font-weight:bold}
+.track{height:14px;position:relative;background:#e6e8df;border-right:1px solid #879992}.fill{display:block;background:var(--green);height:100%}.track:after{content:"";position:absolute;top:-3px;bottom:-3px;left:80%;border-left:1.5px dashed #7e4312}
+.brow.heading{font:12px Arial,sans-serif;color:var(--dim)}.heading span:nth-child(2){text-align:left}
+.paired{display:grid;grid-template-columns:1fr 1.17fr;gap:20px;margin-top:16px}.paired .paper{padding:21px 24px}
+.check{margin:15px 0 5px}.check .axislabels{font-size:14px;color:var(--ink)}
+.check .track{border:0;height:10px;margin-top:5px}.check .track:after{display:none}.check .fill{background:var(--orange)}.check .good{background:var(--green)}
+.narrow{max-width:49em}.citation{margin-top:15px}.sum{display:block;margin-top:7px}.dcontent p{max-width:70em}
+#goal{font-size:16px;font-weight:bold}.explain{margin:9px 0 0}.tab{overflow:auto}#budget{margin-top:18px}
+@media(max-width:860px){.hero,.layout,.paired{grid-template-columns:1fr}.side{border-right:none;border-bottom:1px solid var(--line)}.hero{gap:4px;padding:25px 0}#assume{min-height:0}.intro h3{font-size:21px}.figure{padding-bottom:18px}}
+@media(max-width:600px){header{gap:6px;padding:15px 0}.mono,.num,.tag{font-size:10px}.brand{font-size:17px}.lede{font-size:16px}.buttons{gap:5px}.side,.figure,.note,.intro,.paired .paper{padding:16px}.dcontent{padding:0 16px 16px}.intro{gap:6px}.dcontent td,.dcontent th{padding:7px 3px;font-size:12px}summary{padding:13px 16px}button{padding:9px;font-size:12px}.meter .big{font-size:28px}.meter .label{font-size:15px}.brow{padding:7px 3px;grid-template-columns:48px minmax(0,1fr) 58px;gap:6px;font-size:12px}.money strong{font-size:27px}.money{gap:9px}.legend{gap:8px;font-size:12px}.results{gap:10px}.results .big{font-size:29px}section{margin-bottom:23px}.paired{gap:12px}.synth{font-size:10px}}
+@media(max-width:360px){.axislabels{font-size:12px}.buttons button{padding:7px 5px;font-size:11px}.results b{font-size:13px}.dcontent td,.dcontent th{padding:6px 2px;font-size:11px}.results .big{font-size:26px}.results{gap:5px}.meter{gap:5px}.legend{font-size:11px}}
+@media print{@page{size:A4;margin:13mm}body{background:white;font-size:10pt}main,header,footer{width:100%}*{print-color-adjust:exact}h1{font-size:32pt}h2{font-size:22pt}.hero{padding:16px 0}.hero,.layout,.paired{grid-template-columns:1fr 1fr}.side,.figure,.intro,.note,.paired .paper{padding:12px}input,.buttons,.dcontent,summary{display:none}.lede{font-size:12pt}.small,.muted,.note,.rules{font-size:9pt}#studio{break-before:page}.brow{padding:4px}.paired{break-inside:avoid}section{margin-bottom:18px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> VLA Policies</div><div class="mono">Quaderno 01C &nbsp; / &nbsp; 17 dicembre 2026</div></header>
+<main>
+<div class="hero">
+<div><span class="tag">OpenRGD &nbsp; · &nbsp; Studio SO-101</span>
+<h1>Bastano 20 prove per scegliere?</h1></div>
+<div><span class="synth">Simulazione · Nessuna prova fisica</span>
+<p class="lede">ACT e SmolVLA completano entrambe 12 trasferimenti su 20. Al centro prevale una, ai lati l’altra. Possiamo fidarci di questo risultato?</p>
+<a class="small" href="#studio">Esplora il costo dell’esperimento ↓</a></div>
+</div>
+<noscript>Per i grafici serve JavaScript. Le tabelle si trovano anche nello studio su GitHub.</noscript>
+<section class="paper">
+<div class="intro row"><h3>Da dove parte l’oggetto?</h3><span class="mono">01 &nbsp; / &nbsp; Un esempio costruito</span></div>
+<div class="layout"><div class="side">
+<div class="meter"><label class="label" for="share">Partenze laterali</label><output class="big green" for="share" id="w">50%</output></div>
+<input type="range" min="0" max="100" step="1" value="50" id="share">
+<div class="axislabels"><span>Solo al centro</span><span>Solo ai lati</span></div>
+<div class="buttons" role="group" aria-label="Quota di partenze laterali"><button data-w="20">20% laterali</button><button data-w="50">50% laterali</button><button data-w="80">80% laterali</button></div>
+<div aria-live="polite">
+<div class="results">
+<div class="green"><b>SmolVLA</b><div class="big" id="smol">60%</div></div>
+<div class="red"><b>ACT</b><div class="big" id="act">60%</div></div>
+<div><b>Scarto in punti</b><div class="big" id="gap">0</div></div></div>
+<div class="selection" style="margin-top:14px"><strong>La scelta resta aperta</strong>Intervallo simultaneo al 95%<br><span id="band"></span> punti percentuali.</div>
+</div>
+<p class="footnote">Le percentuali sono medie ricalcolate con il peso scelto. Lo scarto è il risultato di SmolVLA meno quello di ACT.</p>
+</div><div class="figure">
+<div class="label">Quanto può variare il vantaggio?</div>
+<div class="legend small"><span><i></i>Scarto osservato</span><span><i class="zone"></i>Incertezza al 95%</span></div>
+<svg id="figure" viewBox="0 0 460 251" role="img" aria-labelledby="graphTitle graphDesc">
+<title id="graphTitle">Differenza di completamento in punti percentuali</title>
+<desc id="graphDesc">Lo scarto scende da più 30 punti al centro a meno 30 ai lati. L’intervallo comprende lo zero per qualunque frequenza.</desc>
+<g id="grid"></g><polygon id="shade" fill="#c6e1dc" fill-opacity=".72" stroke="#719e97"/>
+<path d="M47 111 H438" stroke="#667d7b" stroke-dasharray="4 4"/>
+<path id="trend" stroke="#00695c" stroke-width="3.5"/>
+<g id="cursor"><line id="whisker" stroke="#153439" stroke-width="2"/><circle id="point" r="6" fill="#00695c" stroke="white" stroke-width="2"/></g>
+</svg>
+<p class="muted">La linea attraversa lo zero al 50%. La fascia comprende lo zero ovunque. Cinque sessioni indipendenti lasciano plausibili entrambe le direzioni.</p>
+</div></div>
+<div class="note"><b>Il denominatore cambia la lettura.</b> Nell’esempio SmolVLA completa 12 prove su 16 avviate, il 75%. Contando anche le quattro mancate partenze arriva al 60%. Per ACT restano nel conto anche i due arresti.</div>
+<details><summary>Controlla le 20 coppie di prove</summary>
+<div class="dcontent"><div class="tab"><table class="pairdata"><thead><tr><th>Posizione</th><th>Entrambe</th><th>Solo ACT</th><th>Solo SmolVLA</th><th>Nessuna</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="muted">Due posizioni centrali e due laterali per sessione. Le due policy affrontano a turno la stessa posizione dopo il ripristino. Le prove con esito ignoto restano nel calcolo con entrambe le ipotesi possibili. Un ripristino non verificato sospende la decisione.</p></div></details>
+</section>
+<section class="sep" id="studio">
+<span class="num">02 &nbsp; / &nbsp; Pianificare lo studio</span>
+<h2>Quanto costa una risposta precisa?</h2>
+<p class="lede narrow">Scegli uno scenario e una riga del grafico. Ogni riga riassume 5.000 esperimenti simulati con quattro coppie di prove per sessione.</p>
+<div class="paper" id="budget"><div class="layout">
+<div class="side">
+<label class="label" for="scenario">Ipotesi sul vantaggio reale</label>
+<select id="scenario">
+<option value="switch">Cambia tra centro e lati</option>
+<option value="advantage">SmolVLA avanti di 25 punti</option>
+<option value="small">SmolVLA avanti di 10 punti</option>
+<option value="drift">Vantaggio variabile di ACT</option>
+<option value="missing">Successi non registrati</option>
+</select>
+<p class="muted" id="assume"></p>
+<div aria-live="polite"><div class="money">
+<div><strong id="n"></strong><span>sessioni</span></div>
+<div><strong id="each"></strong><span>per policy</span></div>
+<div><strong id="both"></strong><span>prove totali</span></div></div>
+<div id="goal"></div><p class="muted explain" id="answer"></p></div>
+</div>
+<div class="figure"><div class="label">Scelta corretta e precisione richiesta</div>
+<div class="brow heading"><span>Sessioni</span><span>Quota di simulazioni</span><span>Esito</span></div>
+<div id="cells" role="group" aria-label="Seleziona le sessioni indipendenti"></div>
+<p class="footnote">La linea tratteggiata indica l’obiettivo esplorativo dell’80%. I valori sono stime da simulazioni.</p>
+</div></div>
+<div class="note" id="takeaway"></div>
+<details><summary>Cosa significa raggiungere l’obiettivo?</summary>
+<div class="dcontent rules">
+<p>Chiediamo che il metodo sostenga la scelta corretta a entrambi gli estremi, con il 20% e l’80% di partenze laterali. Il vantaggio deve superare 5 punti anche considerando l’incertezza. Il primo grafico permette di esplorare tutte le quote. Qui valutiamo solo l’intervallo indicato.</p>
+<p>Entrambi gli intervalli regionali devono essere larghi al massimo 20 punti. In nessun punto fra i due estremi è ammessa una scelta che il vantaggio reale simulato non giustifica. Un risultato incerto è diverso da una scelta sbagliata.</p>
+<p>I parametri sono esempi da rivedere con il laboratorio. L’errore standard Monte Carlo è al massimo di 0,71 punti per percentuale. Le dimensioni del campione condividono estrazioni all’interno dello stesso scenario.</p>
+</div></details></div>
+</section>
+<section class="sep" id="controlli"><span class="num">03 &nbsp; / &nbsp; Controllo negativo</span>
+<h2>Otto sessioni, quaranta etichette</h2>
+<div class="paired">
+<article class="paper"><h3>Quando i dati si ripetono</h3>
+<p>Le policy sono alla pari. Se contiamo cinque volte ogni sessione, la precisione sembra aumentare e possiamo scegliere una policy per errore.</p>
+<p class="muted">La copertura indica quante volte i due intervalli contengono insieme i veri scarti simulati. I valori nel grafico derivano dal calcolo esatto di questo esempio.</p></article>
+<article class="paper"><h3>Copertura simultanea</h3>
+<div class="check"><div class="axislabels"><span>8 sessioni uniche</span><b>100%</b></div><div class="track"><span class="fill good" style="width:100%"></span></div></div>
+<div class="check"><div class="axislabels"><span>40 etichette con copie</span><b id="cov"></b></div><div class="track"><span class="fill" id="copybar"></span></div></div>
+<p class="muted citation">Con le copie, la probabilità di preferire una policy senza un vantaggio reale è del <b id="risk"></b> per almeno una quota di partenze laterali.</p>
+</article></div>
+</section>
+<section class="sep" id="method"><span class="num">04 &nbsp; / &nbsp; Decisione per il laboratorio</span>
+<h2>Prima verifichiamo le sessioni.</h2>
+<p class="lede narrow">Userei le prime 20 prove per policy per controllare gli abbinamenti, i ripristini e le registrazioni. Prima di scegliere la dimensione dello studio serve sapere quante sessioni sono davvero indipendenti.</p>
+<p class="muted narrow">Il confronto SO101-X103 è ancora in programma. Questi calcoli non descrivono le prestazioni di un robot reale. La durata di ogni tentativo, le coordinate fisiche, il margine utile e il carico di lavoro restano da stabilire.</p>
+<p class="small citation"><a href="https://github.com/OpenRGD/vlapolicies.org/blob/main/researches/01c-experimental-design/protocol.md">Protocollo statistico ↗</a> &nbsp; · &nbsp; <a href="https://github.com/OpenRGD/vlapolicies.org/blob/main/researches/01c-experimental-design/operating.csv">Tutti i 90 risultati ↗</a> &nbsp; · &nbsp; <a href="https://openrgd.org/research/so101-embodiment-lab/protocol.json">Protocollo SO-101 ↗</a></p>
+</section></main>
+<footer><span class="mono">VLA Policies &nbsp; / &nbsp; 01C</span><a class="small" href="https://github.com/OpenRGD/vlapolicies.org/tree/main/researches/01c-experimental-design">Studio e codice su GitHub ↗</a></footer>
+<script id="data" type="application/json">{"rows":[{"scenario":"tie","seed":31001,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":4985,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4999,"partial_support":1,"wrong_anywhere":1,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":4992,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":4993,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":4995,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":432,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"tie","seed":31001,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":4998,"both_widths_le_20pp":5000,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":4994,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4999,"partial_support":1,"wrong_anywhere":1,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":4990,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":4992,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":4990,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4998,"partial_support":2,"wrong_anywhere":2,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":4994,"both_widths_le_20pp":532,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"boundary","seed":31002,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":4997,"both_widths_le_20pp":5000,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"small","seed":31003,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"small","seed":31003,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"small","seed":31003,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":4994,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4999,"partial_support":1,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"small","seed":31003,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":4987,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4991,"partial_support":9,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"small","seed":31003,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":4998,"both_widths_le_20pp":0,"smolvla_throughout":1,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4981,"partial_support":18,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"small","seed":31003,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4975,"partial_support":25,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"small","seed":31003,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":4995,"both_widths_le_20pp":0,"smolvla_throughout":5,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4954,"partial_support":41,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"small","seed":31003,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":4994,"both_widths_le_20pp":0,"smolvla_throughout":8,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4900,"partial_support":92,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"small","seed":31003,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":4995,"both_widths_le_20pp":1018,"smolvla_throughout":14,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4829,"partial_support":157,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":8},{"scenario":"small","seed":31003,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":4995,"both_widths_le_20pp":5000,"smolvla_throughout":64,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4595,"partial_support":341,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":64},{"scenario":"advantage","seed":31004,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"advantage","seed":31004,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"advantage","seed":31004,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":4997,"both_widths_le_20pp":0,"smolvla_throughout":8,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4938,"partial_support":54,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"advantage","seed":31004,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":4990,"both_widths_le_20pp":0,"smolvla_throughout":364,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":3789,"partial_support":847,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"advantage","seed":31004,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":4990,"both_widths_le_20pp":0,"smolvla_throughout":2136,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":1409,"partial_support":1455,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"advantage","seed":31004,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":4991,"both_widths_le_20pp":0,"smolvla_throughout":3951,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":300,"partial_support":749,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"advantage","seed":31004,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":4993,"both_widths_le_20pp":0,"smolvla_throughout":4725,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":49,"partial_support":226,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"advantage","seed":31004,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":4992,"both_widths_le_20pp":6,"smolvla_throughout":4994,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":0,"partial_support":6,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":6},{"scenario":"advantage","seed":31004,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":4994,"both_widths_le_20pp":4554,"smolvla_throughout":4999,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":0,"partial_support":1,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":4554},{"scenario":"advantage","seed":31004,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":4995,"both_widths_le_20pp":5000,"smolvla_throughout":5000,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":0,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":5000},{"scenario":"switch","seed":31005,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"switch","seed":31005,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"switch","seed":31005,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":4990,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4995,"partial_support":5,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"switch","seed":31005,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4756,"partial_support":244,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"switch","seed":31005,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":4986,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":15,"act_to_smolvla":0,"no_supported_share":3533,"partial_support":1452,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"switch","seed":31005,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":4992,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":174,"act_to_smolvla":0,"no_supported_share":2017,"partial_support":2809,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"switch","seed":31005,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":4995,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":816,"act_to_smolvla":0,"no_supported_share":732,"partial_support":3452,"wrong_anywhere":1,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"switch","seed":31005,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":4989,"both_widths_le_20pp":70,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":3061,"act_to_smolvla":0,"no_supported_share":27,"partial_support":1912,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":64},{"scenario":"switch","seed":31005,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":4989,"both_widths_le_20pp":4935,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":4404,"act_to_smolvla":0,"no_supported_share":0,"partial_support":596,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":4367},{"scenario":"switch","seed":31005,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":4994,"both_widths_le_20pp":5000,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":4968,"act_to_smolvla":0,"no_supported_share":0,"partial_support":32,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":4968},{"scenario":"drift","seed":31006,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"drift","seed":31006,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"drift","seed":31006,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":4998,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4980,"partial_support":20,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"drift","seed":31006,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":4998,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":213,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":3945,"partial_support":842,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"drift","seed":31006,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":4999,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":2159,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":1162,"partial_support":1679,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"drift","seed":31006,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":4997,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":4130,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":174,"partial_support":696,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"drift","seed":31006,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":4998,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":4858,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":19,"partial_support":123,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"drift","seed":31006,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":5,"smolvla_throughout":0,"act_throughout":5000,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":0,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":5},{"scenario":"drift","seed":31006,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":4579,"smolvla_throughout":0,"act_throughout":5000,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":0,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":4579},{"scenario":"drift","seed":31006,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":5000,"smolvla_throughout":0,"act_throughout":5000,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":0,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":5000},{"scenario":"missing","seed":31007,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":4995,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4992,"partial_support":8,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":4997,"both_widths_le_20pp":0,"smolvla_throughout":3,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4958,"partial_support":39,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":4994,"both_widths_le_20pp":0,"smolvla_throughout":5,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4932,"partial_support":63,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":4999,"both_widths_le_20pp":0,"smolvla_throughout":15,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4858,"partial_support":127,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":4997,"both_widths_le_20pp":0,"smolvla_throughout":33,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4725,"partial_support":242,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":4997,"both_widths_le_20pp":0,"smolvla_throughout":97,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4486,"partial_support":417,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"missing","seed":31007,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":4997,"both_widths_le_20pp":0,"smolvla_throughout":290,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":3979,"partial_support":731,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":0},{"scenario":"extreme","seed":31008,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":4992,"both_widths_le_20pp":0,"smolvla_throughout":5,"act_throughout":3,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4992,"partial_support":0,"wrong_anywhere":8,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":4999,"both_widths_le_20pp":0,"smolvla_throughout":1,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4999,"partial_support":0,"wrong_anywhere":1,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":4998,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":4997,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":4999,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":4996,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":1,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4999,"partial_support":0,"wrong_anywhere":1,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":4998,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"extreme","seed":31008,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":4999,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":null,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":5,"pairs":20,"attempts":40,"replicates":5000,"simultaneous_coverage":5000,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":5000,"partial_support":0,"wrong_anywhere":0,"coverage_after_deduplication":5000,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":10,"pairs":40,"attempts":80,"replicates":5000,"simultaneous_coverage":4896,"both_widths_le_20pp":0,"smolvla_throughout":0,"act_throughout":1,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4978,"partial_support":21,"wrong_anywhere":22,"coverage_after_deduplication":5000,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":20,"pairs":80,"attempts":160,"replicates":5000,"simultaneous_coverage":3886,"both_widths_le_20pp":0,"smolvla_throughout":15,"act_throughout":13,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4706,"partial_support":266,"wrong_anywhere":294,"coverage_after_deduplication":5000,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":40,"pairs":160,"attempts":320,"replicates":5000,"simultaneous_coverage":3339,"both_widths_le_20pp":0,"smolvla_throughout":32,"act_throughout":29,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4500,"partial_support":439,"wrong_anywhere":500,"coverage_after_deduplication":5000,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":80,"pairs":320,"attempts":640,"replicates":5000,"simultaneous_coverage":3488,"both_widths_le_20pp":0,"smolvla_throughout":22,"act_throughout":16,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4654,"partial_support":308,"wrong_anywhere":346,"coverage_after_deduplication":4999,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":120,"pairs":480,"attempts":960,"replicates":5000,"simultaneous_coverage":3620,"both_widths_le_20pp":0,"smolvla_throughout":15,"act_throughout":7,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4751,"partial_support":227,"wrong_anywhere":249,"coverage_after_deduplication":4996,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":160,"pairs":640,"attempts":1280,"replicates":5000,"simultaneous_coverage":3709,"both_widths_le_20pp":1,"smolvla_throughout":10,"act_throughout":7,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4820,"partial_support":163,"wrong_anywhere":180,"coverage_after_deduplication":4991,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":240,"pairs":960,"attempts":1920,"replicates":5000,"simultaneous_coverage":3776,"both_widths_le_20pp":31,"smolvla_throughout":4,"act_throughout":6,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4887,"partial_support":103,"wrong_anywhere":113,"coverage_after_deduplication":4981,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":320,"pairs":1280,"attempts":2560,"replicates":5000,"simultaneous_coverage":3896,"both_widths_le_20pp":1071,"smolvla_throughout":0,"act_throughout":3,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4932,"partial_support":65,"wrong_anywhere":68,"coverage_after_deduplication":4992,"correct_endpoints_and_precision":null},{"scenario":"copies","seed":31009,"sessions":480,"pairs":1920,"attempts":3840,"replicates":5000,"simultaneous_coverage":3955,"both_widths_le_20pp":5000,"smolvla_throughout":0,"act_throughout":0,"smolvla_to_act":0,"act_to_smolvla":0,"no_supported_share":4976,"partial_support":24,"wrong_anywhere":24,"coverage_after_deduplication":4992,"correct_endpoints_and_precision":null}],"assumptions":{"seed":170126,"independent_sessions":5,"poses":{"center":["C1","C2"],"lateral":["L1","L2"]},"lateral_share_percent":[20,80],"margin_pp":5,"joint_confidence_percent":95,"interval_width_pp":20},"joint":{"center":{"11":4,"01":4,"10":1,"00":1},"lateral":{"11":3,"10":4,"00":2,"01":1}},"bands":[[-588,787],[-787,588]],"duplicates":[0.6708092499575371,0.09576286489048662]}</script>
+<script>
+'use strict';
+const id=s=>document.getElementById(s);
+const data=JSON.parse(id('data').textContent);
+const fmt=(x,d=2)=>x.toLocaleString('it-IT',{maximumFractionDigits:d,useGrouping:'always'});
+const pct=x=>fmt(x)+'%';
+const signed=x=>Math.abs(x)<1e-8?'0':(x>0?'+':'−')+fmt(Math.abs(x));
+const text=(name,value)=>{id(name).textContent=value};
+const make=(tag,cls,value)=>{
+    const node=document.createElement(tag);node.className=cls;
+    if(value!==undefined)node.textContent=value;
+    return node;
+};
+const attrs=(node,values)=>{for(const [k,v] of Object.entries(values))node.setAttribute(k,v)};
+const rows=['center','lateral'].map((region,i)=>{
+    const r=data.joint[region],tr=make('tr','');
+    for(const s of [i?'Laterale':'Centrale',r['11'],r['10'],r['01'],r['00']])tr.append(make('td','',s));
+    id('counts').append(tr);
+    const total=Object.values(r).reduce((a,b)=>a+b,0);
+    return {s:100*(r['11']+r['01'])/total,a:100*(r['11']+r['10'])/total,
+        lo:data.bands[i][0]/10,hi:data.bands[i][1]/10};
+});
+const x=w=>47+391*w/100,y=d=>111-d*.92;
+const svg=(tag,info,value)=>{
+    const t=document.createElementNS('http://www.w3.org/2000/svg',tag);
+    attrs(t,info);if(value!==undefined)t.textContent=value;id('grid').append(t);
+};
+for(const g of [-100,-50,0,50,100]){
+    svg('line',{x1:x(0),x2:x(100),y1:y(g),y2:y(g),stroke:'#d6e0db'});
+    svg('text',{x:40,y:y(g)+4,fill:'#425b62','text-anchor':'end','font-size':14},signed(g));
+}
+for(const v of [0,25,50,75,100]){
+    svg('text',{x:x(v),y:224,fill:'#425b62','text-anchor':'middle','font-size':14},pct(v));
+}
+svg('text',{x:244,y:247,fill:'#425b62','text-anchor':'middle','font-size':14},'Quota di partenze laterali');
+const xy=(w,d)=>x(w)+','+y(d);
+id('shade').setAttribute('points',[xy(0,rows[0].lo),xy(0,rows[0].hi),
+    xy(100,rows[1].hi),xy(100,rows[1].lo)].join(' '));
+id('trend').setAttribute('d','M'+xy(0,rows[0].s-rows[0].a)+' L'+xy(100,rows[1].s-rows[1].a));
+function share(){
+    const w=Number(id('share').value);
+    const mix=k=>((100-w)*rows[0][k]+w*rows[1][k])/100;
+    const s=mix('s'),a=mix('a'),lo=mix('lo'),hi=mix('hi');
+    text('w',pct(w));text('smol',pct(s));text('act',pct(a));text('gap',signed(s-a));
+    text('band','da '+signed(lo)+' a '+signed(hi));
+    attrs(id('whisker'),{x1:x(w),x2:x(w),y1:y(hi),y2:y(lo)});
+    attrs(id('point'),{cx:x(w),cy:y(s-a)});
+    id('share').setAttribute('aria-valuetext',pct(w)+' di partenze laterali');
+    for(const button of document.querySelectorAll('[data-w]')){
+        button.setAttribute('aria-pressed',String(Number(button.dataset.w)===w));
+    }
+}
+for(const b of document.querySelectorAll('[data-w]'))b.onclick=()=>{id('share').value=b.dataset.w;share()};
+id('share').oninput=share;share();
+const assumptions={
+    switch:['SmolVLA ha 30 punti di vantaggio al centro e ACT 30 ai lati. Cerchiamo due scelte opposte.','smolvla_to_act'],
+    advantage:['SmolVLA ha 25 punti di vantaggio in entrambe le zone. Cerchiamo la stessa scelta in tutto l’intervallo.','smolvla_throughout'],
+    small:['SmolVLA ha 10 punti di vantaggio in entrambe le zone. Il margine utile è di 5 punti.','smolvla_throughout'],
+    drift:['ACT ha 45 punti di vantaggio nella prima metà e 5 nella seconda. La media è 25 punti in entrambe le zone.','act_throughout'],
+    missing:['SmolVLA ha 25 punti di vantaggio. Nascondiamo il 40% dei suoi esiti nelle coppie in cui riesce solo SmolVLA.','smolvla_throughout']
+};
+let budget=160;
+function render(){
+    const goal=id('scenario').value;
+    const [explain,metric]=assumptions[goal];
+    text('assume',explain);
+    const cells=data.rows.filter(r=>r.scenario===goal);
+    const selected=cells.find(r=>r.sessions===budget);
+    const percent=(r,k)=>pct(100*r[k]/r.replicates);
+    const field='correct_endpoints_and_precision';
+    const first=cells.find(r=>r[field]>=.8*r.replicates);
+    text('n',fmt(budget));text('each',fmt(selected.pairs));text('both',fmt(selected.attempts));
+    const n=selected[field];
+    text('goal',n===0?'Nessuna delle 5.000 simulazioni soddisfa tutti i criteri.':
+        fmt(n)+' simulazioni su '+fmt(selected.replicates)+' soddisfano tutti i criteri.');
+    text('answer','Scelte corrette ai due estremi in '+fmt(selected[metric])+' casi ('+
+        percent(selected,metric)+'). Entrambi gli intervalli sono larghi al massimo 20 punti in '+
+        fmt(selected.both_widths_le_20pp)+' casi ('+percent(selected,'both_widths_le_20pp')+').');
+    text('takeaway',first?
+        'Il primo valore provato che raggiunge l’obiettivo è '+fmt(first.sessions)+' sessioni, cioè '+
+        fmt(first.attempts)+' tentativi complessivi. È un esempio di pianificazione. I valori intermedi restano da verificare.':
+        'Nessun valore provato raggiunge l’obiettivo, neppure con 480 sessioni. Prima di aumentare il numero di prove occorre rivedere il disegno.');
+    const nodes=[];
+    for(const r of cells){
+        const button=make('button','brow'),bar=make('span','track'),fill=make('span','fill');
+        fill.style.width=(100*r[field]/r.replicates)+'%';bar.append(fill);
+        button.append(make('span','',r.sessions),bar,make('span','',percent(r,field)));
+        attrs(button,{'aria-pressed':String(r.sessions===budget),'aria-label':r.sessions+
+            ' sessioni, criteri soddisfatti nel '+percent(r,field)+' dei casi','data-n':r.sessions});
+        button.onclick=()=>{
+            budget=r.sessions;
+            render();document.querySelector('[data-n="'+budget+'"]').focus({preventScroll:true});
+        };
+        nodes.push(button);
+    }
+    id('cells').replaceChildren(...nodes);
+}
+id('scenario').onchange=render;render();
+text('cov',pct(100*data.duplicates[0]));text('risk',pct(100*data.duplicates[1]));
+id('copybar').style.width=100*data.duplicates[0]+'%';
+
+</script>
+</body></html>
