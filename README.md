@@ -6,11 +6,19 @@ This public research archive from [OpenRGD](https://openrgd.org/vla) examines ho
 
 ## Latest study
 
+[**Can the SO-101 lab run a matched ACT and SmolVLA pilot?**](researches/01f-pilot-readiness/) · 18 December 2026
+
+The proposed five-session pilot pairs 40 attempts across four starting poses. The illustrative schedule changes policy 28 times. A [resource calculation](researches/01f-pilot-readiness/protocol.md#time-and-resource-model) shows how those changes affect the time needed. The [readiness review](researches/01f-pilot-readiness/readiness.csv) identifies what the lab still needs to verify before physical work.
+
+[Browse the research index](researches/) · [Quaderno 01F in italiano](researches/01f-pilot-readiness/#quaderno-in-italiano) · [Scheda operativa](researches/01f-pilot-readiness/operator.it.md)
+
+## Adaptive design
+
 [**Can we stop an ACT versus SmolVLA comparison early?**](researches/01e-adaptive-design/) · Opened 17 December 2026
 
 A separate calculation of 392 planning results moved two sample-size thresholds. Across 100,000 synthetic schedules, one early stopping rule preserved the fixed plan’s decision at both workload endpoints. A faster rule relied on a stable expected advantage and failed when that advantage reversed. The [independent review](researches/01e-adaptive-design/reviewer.md) remains open.
 
-[Browse the research index](researches/) · [Quaderno 01E in italiano](researches/01e-adaptive-design/#quaderno-in-italiano)
+[Quaderno 01E in italiano](researches/01e-adaptive-design/#quaderno-in-italiano)
 
 ## Experimental efficiency
 
@@ -46,7 +54,7 @@ In a comparison of π₀.₅ and Wall-X, changing the share of precision placeme
 
 ## Reproduce the analyses
 
-From the repository root, run these commands with Python 3.9 or later. All five scripts use the standard library and run offline. Keep the 01C and 01D directories in place for the later studies. For the last three studies, append `--quick` to skip regenerating the Monte Carlo counts.
+From the repository root, run these commands with Python 3.9 or later. All six scripts use the standard library and run offline. Keep the preceding studies in place for the later ones. For 01C through 01E, append `--quick` to skip regenerating the Monte Carlo counts.
 
 ```sh
 python3 researches/01a-so101-task-mix/reproduce.py
@@ -54,6 +62,7 @@ python3 researches/01b-state-of-the-art/reproduce.py
 python3 -B researches/01c-experimental-design/reproduce.py
 python3 -B researches/01d-experimental-efficiency/reproduce.py --workers 4
 python3 -B researches/01e-adaptive-design/reproduce.py --workers 4
+python3 -B researches/01f-pilot-readiness/reproduce.py
 ```
 
 For background on the robot and its evaluation protocol, see the [OpenRGD SO-101 evaluation](https://openrgd.org/lerobot/so101-evaluation). Each note identifies which results come from other authors, which calculations we performed and which experiments remain proposals.

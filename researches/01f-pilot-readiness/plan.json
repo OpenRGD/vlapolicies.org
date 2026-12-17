@@ -1,0 +1,44 @@
+{
+  "study": "VLA-POLICIES-01F",
+  "opened": "2026-12-18",
+  "purpose": "feasibility_only",
+  "reference_revision": "2ddd1917ee8f1308c84545313e66d3adac8f511f",
+  "local_blobs": {
+    "01c-experimental-design/bounds.py": "30f84000d04e7d4d403a1cae7f9f6c5111c53d20",
+    "01c-experimental-design/design.json": "737506e5db3ad564f928f49b9a78add0f8b0ec04",
+    "01c-experimental-design/paired.py": "3abd60de8d8955abe31f1a53ce9fd3814c8dcf59",
+    "01c-experimental-design/synthetic.csv": "82ddb705a65c436675c61d2798c7351c73c1cf25",
+    "01d-experimental-efficiency/plan.json": "8f13446c28eb2718a87de45f1869478523f5933a",
+    "01e-adaptive-design/plan.json": "c491975dd3f32230ad20a440dedd9742ba2a0e49",
+    "01e-adaptive-design/reviewer.md": "ce50742430e58eee42113cc16b6799e5da25a87a"
+  },
+  "source_blobs": {
+    "data/research/so101/protocol.v1.json": "f0a1d51bec634279b06bda876d4e899b79b30ef4",
+    "data/research/so101/evidence.json": "60c18cbd5673f95973193299ba60cc549e64f286",
+    "docs/editorial/VLA_AUTHORITY_BACKLOG.md": "b15bebc0148d95b3eaeea0e4cc68688a994c1c6c",
+    "app/research/so101-embodiment-lab/trial-template.csv/route.ts": "23f956f8d127fe2ece1ceca182097840c19fc4bc",
+    "scripts/validate-so101-evidence.mjs": "86bf325ad86ac4c12f2fa5fa771fbc62017764f4"
+  },
+  "header_sha256_lf": "7881c6f0a37da6d0bdf4c590705fb1e1e44f81036ba7769f052305bd272b3ace",
+  "illustrative_minutes": {
+    "setup_per_session": 12,
+    "attempt_including_reset": 3,
+    "extra_per_change": 1,
+    "review_per_session": 5,
+    "total_allowance": 230
+  },
+  "pilot": {
+    "target": "SO101-X103",
+    "adaptive_stopping": false,
+    "measured_attempts_in_this_study": 0,
+    "independent_unit": null,
+    "physical_start": null,
+    "physical_time_limit_s": null,
+    "confirmed_order_seed": null,
+    "approved_budget": null,
+    "measured_times": null,
+    "measured_costs": null,
+    "approval": null,
+    "authorizes_actuation": false
+  }
+}

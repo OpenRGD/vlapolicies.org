@@ -1,0 +1,6 @@
+case,origin,planned,recorded,executed_record_lost,unexecuted,recorded_unknown,known_failures,known_nonstarts,recorded_aborts,reset_affected_pairs,analyzable_pairs,policy_choice
+fixture_full,SYNTHETIC,40,40,0,0,0,16,4,2,0,20,WITHHELD
+halt_at_first_abort,SYNTHETIC,40,27,0,13,0,11,3,1,0,13,WITHHELD
+lost_record,SYNTHETIC,40,39,1,0,0,15,3,2,0,19,WITHHELD
+unknown_outcome,SYNTHETIC,40,40,0,0,1,16,4,2,0,19,WITHHELD
+unverified_reset,SYNTHETIC,40,40,0,0,0,16,4,2,1,19,WITHHELD

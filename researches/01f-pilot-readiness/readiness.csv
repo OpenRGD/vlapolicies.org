@@ -1,0 +1,19 @@
+input,stage,status,role,evidence
+time_limit_s,pilot,OPEN,Methods lead,Freeze the task clock start and deadline in seconds with the adjudication rule before any attempt.
+robot_and_calibration,pilot,OPEN,Lab lead,Match both arm identities and mapping to the session. Record robot configuration and calibration digests and supervised verification.
+cameras_and_visibility,pilot,OPEN,Data lead,Record stream names and feature map with resolution and frame rate. Verify the four poses and target are visible and document clock alignment.
+object_destination_and_setup,pilot,OPEN,Lab lead,Record object mass and geometry with target boundaries and the reviewed workspace layout.
+start_geometry_and_tolerances,pilot,OPEN,Lab lead,Define C1 C2 L1 L2 in a named frame with tolerances and reference views. Document training distance and visibility.
+reset_verification,pilot,OPEN,Operator,Agree on the evidence required before each assigned attempt and who verifies it. Retain deviations.
+session_independence_basis,confirmation,OPEN,Methods lead,Review day and session grouping with operator changes and carryover. Justify the unit or redesign.
+session_count,pilot,OPEN,Study lead,Approve the five-session proposal or issue a new version with a fixed session count. Keep the pilot separate from confirmation.
+order_seed,pilot,OPEN,Methods lead,Freeze seed and algorithm with the ordered mapping to actual identifiers and a dated digest before observing outcomes.
+checkpoints_and_training_recipe,pilot,OPEN,Policy lead,Pin both checkpoints with training data and recipe and report any asymmetry in tuning or training resources.
+held_out_data_split,pilot,OPEN,Data lead,Document training and validation and evaluation episode identities with a contamination check. Exclude pilot data from confirmation.
+execution_versions_and_timing,pilot,OPEN,Runtime lead,Pin runtime versions and action units and rates and chunks. Verify synchronous mode and retain timing references with clock provenance.
+motion_criterion_window_and_evidence,pilot,OPEN,Methods lead,Define measured onset criterion and observation window and unknown state independently of command dispatch.
+workload_range_and_justification,confirmation,OPEN,Study lead,Document the intended use and support for the proposed mix of lateral starts.
+margin_and_justification,confirmation,OPEN,Study lead,Justify a useful difference using the consequences of a wrong choice.
+precision_target_and_resources,confirmation,OPEN,Study lead,Use measured costs and a defensible precision target to select or reject a confirmatory cap.
+abort_rules_and_supervised_preflight,pilot,OPEN,Lab lead,Document session-specific supervised preflight and approved stopping and recovery procedures with accountable human oversight.
+analysis_review_and_frozen_revision,pilot,OPEN,Study lead,Record review of the descriptive protocol and frozen revision with a resource allowance and review trail. Track the independent 01E opinion separately.
