@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLA Policies · Quando conviene fermarsi? · Quaderno 01E</title>
+<style>
+
+
+
+:root{--ink:#172e35;--dim:#4d6265;--deep:#11363b;--green:#00695c;--orange:#ab4326;--line:#cbd6d1;--bg:#f4f4ee;--paper:#fffefa;--mono:ui-monospace,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1080px,91vw);margin:auto}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid var(--ink)}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{color:var(--orange)}
+.brand{display:flex;align-items:center;gap:10px;font-size:19px;letter-spacing:-.7px;font-weight:700}
+.mark{width:26px;height:26px;display:inline-grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:3px;transform:skew(-12deg)}
+.mark i{height:60%;background:var(--green)}.mark i:nth-child(2){height:100%}.mark i:last-child{height:80%;background:var(--orange)}
+.mono,.num,.tag,small{font:600 11px/1.4 var(--mono);letter-spacing:1.04px;text-transform:uppercase}
+.tag,.num{color:var(--green)}
+.hero{padding:38px 0 30px;display:grid;grid-template-columns:1.45fr 1fr;gap:35px;align-items:end}
+h1,h2,.big{font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0;line-height:1.04;letter-spacing:-.04em}
+h1{font-size:clamp(39px,5vw,63px);margin-top:11px;text-wrap:balance}
+h2{font-size:clamp(29px,3.8vw,41px);line-height:1.13}
+h3{font-size:20px;letter-spacing:-.04em;line-height:1.22;margin:0 0 9px}
+p{margin:0 0 .75em}p:last-child{margin-bottom:0}
+.lede{font-size:18px;line-height:1.48}
+.muted,.footnote,.note{color:var(--dim);font-size:14px;line-height:1.55}
+section{margin-bottom:36px}
+.paper{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.intro{padding:20px 26px;background:var(--deep);color:#fff}
+.intro a,.intro .mono{color:#c4e7d9}
+.intro h3{margin:4px 0 0;font-size:23px}
+.layout{display:grid;grid-template-columns:1fr 1.15fr}
+.side,.figure,.pad{padding:25px 26px}
+.side{border-right:1px solid var(--line)}
+.label{font-weight:bold;font-size:16px}
+#percent{font:600 24px/1.1 var(--mono);color:var(--green)}
+input[type=range]{width:100%;margin:12px 0 1px;accent-color:var(--green);height:24px;cursor:pointer}
+button{color:var(--ink);background:transparent;cursor:pointer;font:600 13px/1.25 Arial,sans-serif;border:1px solid #aebfb7;border-radius:4px;padding:8px 11px}
+button:hover,button[aria-pressed=true]{color:#fff;background:var(--deep);border-color:var(--deep)}
+:focus-visible{outline:3px solid #b96616;outline-offset:3px}
+.buttons{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0 16px}
+.results{padding:15px 0 2px;border-top:1px solid var(--line);display:flex;gap:32px}
+.big{font-size:clamp(32px,3.5vw,44px);line-height:1.13}
+.green{color:var(--green)}.red{color:var(--orange)}.bold{font-weight:bold}
+.verdict{margin-top:10px;font-size:15px}
+.figure{align-self:center}
+svg{display:block;width:100%;height:auto;font-family:Arial,sans-serif}
+.figure .footnote{margin:4px 0 0}
+.note{padding:16px 26px;background:#e8f1ec;border-top:1px solid var(--line);color:#244d49}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:15px 26px;font-size:14px;font-weight:700}summary::marker{color:var(--green)}
+.dcontent{padding:0 26px 23px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.35;table-layout:auto}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:9px 5px}
+th{font-size:12px;color:var(--dim)}th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}
+tbody tr:last-child td{border-bottom:none}
+tfoot{font-weight:700}
+td{text-wrap:pretty}
+.tbl{margin:12px 0}
+.sep{border-top:1px solid #9aaba7;padding-top:24px}
+.num{margin:0 0 8px;display:block}
+.duo,.trio{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.trio{grid-template-columns:repeat(3,1fr)}
+.duo .paper,.trio>div{padding:22px}
+
+
+
+.hero{align-items:center}.hero>div,.layout>*,.duo>*,.trio>*,.controls>*{min-width:0}
+.synth{background:#f7e6cf;border:1px solid #e4c49f;border-radius:4px;padding:5px 9px;color:#703914;letter-spacing:.7px;font:600 11px/1.35 var(--mono);text-transform:uppercase}
+h1{max-width:16ch}.lede{margin-top:12px}.intro h2{font-size:clamp(25px,3vw,34px);margin-top:4px}
+select{display:block;cursor:pointer;background:var(--paper);color:var(--ink);border:1px solid #889e99;border-radius:4px;font:inherit;width:100%;padding:10px 24px 10px 9px;margin:6px 0}
+.controls{display:grid;grid-template-columns:1.75fr 1fr;gap:22px}
+.legend{margin-top:6px}.layout{grid-template-columns:1.4fr 1fr;border-top:1px solid var(--line)}
+.head{font-size:13px;font-weight:bold;color:var(--dim);margin-bottom:13px}
+.bar{margin-bottom:18px}.bar:last-child{margin-bottom:0}
+.track{height:13px;background:#e6ebe7;margin:6px 0 3px;border-radius:2px;overflow:hidden}
+.track i{display:block;height:100%;background:#556e76}
+.completion .track i{background:var(--green)}.stable .track i{background:#bf622f}
+.row strong{font-size:17px}.bar .muted{font-size:13px}
+.kpi{font:500 19px/1.2 var(--mono);letter-spacing:-.7px}
+.row{gap:4px 8px}.alert{background:#f9e9d8;color:#753017}
+#take{font-size:16px;line-height:1.5}.fig{padding-top:2px}
+figure{margin:0}.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--dim)}
+.trio>div{background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.trio p{font-size:15px}.sep h2{max-width:24em;text-wrap:pretty}.gap{margin:14px 0 0}
+.tip{margin:18px 0 0;padding:14px 17px;border-left:3px solid var(--orange);background:#faead8}
+.breakdown{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.breakdown p{font-size:14px}.breakdown h3{font-size:17px}.split{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px}
+.fine{font-size:13px;line-height:1.55}.no{color:var(--orange);font-size:13px;font-weight:bold}
+.timing{display:grid;grid-template-columns:1fr 1fr;border-radius:5px;overflow:hidden;font-size:14px;line-height:1.33;font-weight:bold;margin:18px 0}
+.timing div{padding:14px 16px}.timing div:first-child{background:var(--deep);color:#fff}.timing div:last-child{background:#efd5c0;color:#752e12}
+.timing small{display:block;margin-bottom:6px}.head+.tbl{margin-top:0}.nowrap{white-space:nowrap}abbr{text-decoration:none}
+footer{padding:20px 0 36px;border-top:1px solid var(--ink);font-size:14px}
+@media(max-width:850px){.hero,.layout{grid-template-columns:1fr;gap:0}.hero{gap:10px;padding:26px 0 22px}h1{max-width:none}.side{border:0;border-bottom:1px solid var(--line)}.trio,.duo{grid-template-columns:1fr;gap:12px}.lede{margin-top:2px}.trio>div{padding:18px}}
+@media(max-width:610px){header{padding:14px 0;gap:9px}.brand{font-size:17px}.synth{font-size:10px}.controls,.breakdown{grid-template-columns:1fr;gap:10px}.breakdown>div{border-top:1px solid var(--line);padding:11px 0 1px}.note,.pad,.intro,.side,.figure,.duo .paper,summary{padding:16px}.dcontent{padding:0 16px 16px}.mono{letter-spacing:.7px}.row strong{font-size:15px}.kpi{font-size:17px}.lede{font-size:16px}.timing div{padding:11px}.timing small{font-size:10px;letter-spacing:.5px}th,td{font-size:13px;padding:8px 3px}.num{letter-spacing:.7px}.hero h1{font-size:39px}.fine{font-size:13px}section{margin-bottom:27px}.intro h2{font-size:26px}.bar .muted{font-size:12px}.trio>div{padding:15px}#take{font-size:15px}.gap{font-size:15px}}
+@media print{body{background:white}.paper,.trio>div,.timing{break-inside:avoid}select{appearance:none}.track, .track i, .timing div,.intro{print-color-adjust:exact}summary{display:none}details>.dcontent{display:block}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> VLA Policies <span class="mono">/ OpenRGD</span></div><div class="synth">Studio sintetico · 01E</div></header>
+<main>
+<div class="hero">
+<div><div class="tag">Quaderno di ricerca &nbsp; / &nbsp; SO-101</div><h1>Quando conviene fermarsi?</h1></div>
+<div><p class="lede">Confrontiamo ACT e SmolVLA sulle stesse partenze. Se ci fermiamo prima, quali conclusioni possiamo ancora difendere?</p>
+<p class="muted">Tre regole, dieci scenari e due limiti di spesa. Ogni sessione simulata comprende otto tentativi. La revisione esterna è ancora da assegnare.</p></div>
+</div>
+<noscript><p>Attiva JavaScript per esplorare i risultati salvati nel file. La lettura delle altre sezioni è disponibile anche senza JavaScript.</p></noscript>
+<section class="paper" id="confronto">
+<div class="intro"><div class="mono">01 &nbsp; / &nbsp; Esperimento simulato</div><h2>Quante sessioni servono in media?</h2></div>
+<div class="pad">
+<div class="controls">
+<div><label for="scenario" class="label">Scenario</label>
+<select id="scenario">
+<option value="switch">Cambio · discordanza 50%</option>
+<option value="medium_discordance">Cambio · discordanza 65%</option>
+<option value="high_discordance">Cambio · discordanza 80%</option>
+<option value="weak_switch">Cambio · effetto debole</option>
+<option value="advantage">Vantaggio di SmolVLA</option>
+<option value="tie">Parità</option>
+<option value="boundary">Vantaggio sul margine</option>
+<option value="missing">Perdita selettiva di esiti</option>
+<option value="reversal">Inversione a metà</option>
+<option value="same_day">Effetto di giornata</option>
+</select></div>
+<div><label for="cap" class="label">Limite del piano</label><select id="cap">
+<option value="420">420 sessioni</option><option value="250">250 sessioni</option>
+</select></div>
+</div>
+<div class="muted legend" id="desc"></div>
+</div>
+<div aria-live="polite">
+<div class="layout">
+<figure class="side"><figcaption class="head" id="scale"></figcaption><div id="bars"></div></figure>
+<div class="figure">
+<div class="head">Decisioni su 5.000 esperimenti</div>
+<table class="tbl"><thead><tr><th>Regola</th><th>Corrette</th><th>Errate</th><th>Aperte</th></tr></thead><tbody id="results"></tbody></table>
+<p class="muted fine">Per decidere servono intervalli sufficientemente stretti e una preferenza al 20% e all’80% di partenze laterali. Basta una scelta sbagliata fra queste due quote, estremi inclusi, per contare un errore.</p>
+</div>
+</div>
+<div class="note" id="take"></div></div>
+<details><summary>Quando si sono fermate le prove? Dati e incertezza</summary>
+<div class="dcontent"><div id="breakdown" class="breakdown"></div><p class="muted gap" id="looks"></p>
+<p class="muted">L’errore standard misura quanto è precisa la media simulata. Il 90° percentile indica entro quante sessioni si chiude almeno il 90% degli esperimenti. Il risparmio si riferisce al limite scelto. I costi di preparazione, controllo e ripristino restano da misurare.</p></div></details>
+</section>
+<section class="sep">
+<span class="num">02 &nbsp; / &nbsp; Cosa cambia tra le regole</span><h2>Due motivi diversi per chiudere prima</h2>
+<div class="trio">
+<div><h3>Piano fisso</h3><p>Attende l’ultima sessione. Stima il vantaggio medio sul piano intero, anche quando il vantaggio cambia nel tempo. Le sessioni devono essere indipendenti.</p></div>
+<div><h3 class="green">Esito vincolato</h3><p>Si ferma quando ogni prosecuzione conserva la scelta ai due estremi o quando nessuna può portare a una decisione. Se sceglie, pubblica intervalli più prudenti.</p></div>
+<div><h3 class="red">Media stabile</h3><p>Si ferma alla prima scelta sostenuta dai dati. Richiede che, dato tutto ciò che è accaduto prima, il vantaggio atteso per ciascuna regione resti costante.</p></div>
+</div>
+<p class="gap">Un tentativo assegnato conta anche se il robot non parte. In ogni coppia confrontiamo la stessa posa. Una coppia è discorde quando riesce una sola policy. Il margine da superare è di 5 punti percentuali e la larghezza massima dell’intervallo per ciascuna regione è di 20 punti.</p>
+</section>
+<section class="sep" id="drift">
+<span class="num">03 &nbsp; / &nbsp; Un controesempio esatto</span>
+<h2>Alla centesima sessione sembra tutto deciso</h2>
+<div class="timing"><div><small>Sessioni 1–125</small>Riesce solo SmolVLA</div><div><small>Sessioni 126–250</small>Riesce solo ACT</div></div>
+<p>Immaginiamo la stessa sequenza in tutte le pose. Il vantaggio finale è zero. La regola che presume una media stabile sceglie SmolVLA alla sessione 100 con un intervallo da +88,6 a +100 punti in entrambe le regioni.</p>
+<p>La regola che conserva l’esito si ferma alla sessione 225 senza indicare una preferenza. Il piano fisso termina a 250 con intervalli da −23,2 a +23,2 punti. Un esito aperto non dimostra l’equivalenza delle policy.</p>
+<button type="button" id="show">Esplora l’inversione con esiti casuali ↑</button>
+</section>
+<section class="sep" id="replica">
+<span class="num">04 &nbsp; / &nbsp; Verifica di 01D</span><h2>Il numero di sessioni dipende anche dal campione simulato</h2>
+<div class="duo">
+<div class="paper"><h3>Prima soglia per la regola di 01D</h3>
+<table class="tbl"><thead><tr><th>Scenario</th><th>01D</th><th>Replica</th></tr></thead><tbody id="crossings"></tbody></table>
+<p class="muted">Sono le prime dimensioni della griglia che superano il criterio dell’80% dopo la correzione per l’incertezza della simulazione.</p></div>
+<div class="paper"><h3>Perché cambia la soglia?</h3>
+<p>Con l’80% di coppie discordi, a 420 sessioni servivano almeno 4.971 esiti positivi su 6.000. Il primo calcolo ne ha contati 4.995 e la replica 4.905.</p>
+<p>Abbiamo ricalcolato 392 combinazioni con nuovi numeri casuali. Lo scarto massimo fra le percentuali è di 2,05 punti. Anche oscillazioni più piccole possono spostare la prima soglia.</p></div>
+</div>
+<p class="tip"><strong>Scelta proposta.</strong> Mantenere il piano fisso come riferimento e sottoporre a revisione la regola che ne conserva l’esito. Prima di fissare un budget reale occorre capire se il robot, l’operatore o la giornata rendono dipendenti le sessioni.</p>
+</section>
+</main>
+<footer><span class="mono">VLA-POLICIES-01E · Studio aperto il 17/12/2026</span><div><a href="https://github.com/OpenRGD/vlapolicies.org/tree/main/researches/01e-adaptive-design">Studio e dati</a> · <a href="https://github.com/OpenRGD/vlapolicies.org/blob/main/researches/01e-adaptive-design/reviewer.md">Revisione</a></div></footer>
+<script type="application/json" id="data">{"cases":{"switch-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":4162,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":4162,"cap_open":838,"miss_on_release":6,"scope":"in_scope"},"completion":{"mean_sessions":249.7376,"mcse_sessions":0.0186,"p90_sessions":250,"saved_percent":0.105,"combined":4162,"wrong_anywhere":0,"early_yes":0,"early_open":232,"cap_yes":4162,"cap_open":606,"miss_on_release":6,"scope":"in_scope"},"stable":{"mean_sessions":227.621,"mcse_sessions":0.2156,"p90_sessions":250,"saved_percent":8.9516,"combined":4277,"wrong_anywhere":0,"early_yes":4180,"early_open":0,"cap_yes":97,"cap_open":723,"miss_on_release":7,"scope":"in_scope"}},"medium_discordance-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":121,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":121,"cap_open":4879,"miss_on_release":1,"scope":"in_scope"},"completion":{"mean_sessions":248.528,"mcse_sessions":0.0449,"p90_sessions":250,"saved_percent":0.5888,"combined":121,"wrong_anywhere":0,"early_yes":0,"early_open":1116,"cap_yes":121,"cap_open":3763,"miss_on_release":1,"scope":"in_scope"},"stable":{"mean_sessions":249.9038,"mcse_sessions":0.0136,"p90_sessions":250,"saved_percent":0.0385,"combined":123,"wrong_anywhere":0,"early_yes":65,"early_open":0,"cap_yes":58,"cap_open":4877,"miss_on_release":1,"scope":"in_scope"}},"high_discordance-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":244.0426,"mcse_sessions":0.0569,"p90_sessions":250,"saved_percent":2.383,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":4487,"cap_yes":0,"cap_open":513,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"}},"weak_switch-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":18,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":18,"cap_open":4982,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":240.0412,"mcse_sessions":0.0769,"p90_sessions":245,"saved_percent":3.9835,"combined":18,"wrong_anywhere":0,"early_yes":0,"early_open":4778,"cap_yes":18,"cap_open":204,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":249.953,"mcse_sessions":0.0122,"p90_sessions":250,"saved_percent":0.0188,"combined":25,"wrong_anywhere":0,"early_yes":19,"early_open":0,"cap_yes":6,"cap_open":4975,"miss_on_release":0,"scope":"in_scope"}},"advantage-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":4741,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":4741,"cap_open":259,"miss_on_release":21,"scope":"in_scope"},"completion":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":4741,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":4741,"cap_open":259,"miss_on_release":21,"scope":"in_scope"},"stable":{"mean_sessions":230.5738,"mcse_sessions":0.1589,"p90_sessions":245,"saved_percent":7.7705,"combined":4749,"wrong_anywhere":0,"early_yes":4579,"early_open":0,"cap_yes":170,"cap_open":251,"miss_on_release":17,"scope":"in_scope"}},"tie-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":225.0648,"mcse_sessions":0.0124,"p90_sessions":225,"saved_percent":9.9741,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":5000,"cap_yes":0,"cap_open":0,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"}},"boundary-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":227.147,"mcse_sessions":0.0665,"p90_sessions":237,"saved_percent":9.1412,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":4997,"cap_yes":0,"cap_open":3,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"}},"missing-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":236.6552,"mcse_sessions":0.0296,"p90_sessions":237,"saved_percent":5.3379,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":5000,"cap_yes":0,"cap_open":0,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"}},"reversal-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":225.1272,"mcse_sessions":0.0174,"p90_sessions":225,"saved_percent":9.9491,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":5000,"cap_yes":0,"cap_open":0,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"invalid_drift"}},"same_day-250":{"fixed":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":1,"early_yes":0,"early_open":0,"cap_yes":1,"cap_open":4999,"miss_on_release":1,"scope":"invalid_dependence"},"completion":{"mean_sessions":227.334,"mcse_sessions":0.0775,"p90_sessions":237,"saved_percent":9.0664,"combined":0,"wrong_anywhere":1,"early_yes":0,"early_open":4938,"cap_yes":1,"cap_open":61,"miss_on_release":1,"scope":"invalid_dependence"},"stable":{"mean_sessions":250.0,"mcse_sessions":0.0,"p90_sessions":250,"saved_percent":0.0,"combined":0,"wrong_anywhere":1,"early_yes":0,"early_open":0,"cap_yes":1,"cap_open":4999,"miss_on_release":1,"scope":"invalid_dependence"}},"switch-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":4985,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":4985,"cap_open":15,"miss_on_release":13,"scope":"in_scope"},"completion":{"mean_sessions":412.2276,"mcse_sessions":0.0437,"p90_sessions":420,"saved_percent":1.8506,"combined":4985,"wrong_anywhere":0,"early_yes":4317,"early_open":1,"cap_yes":668,"cap_open":14,"miss_on_release":7,"scope":"in_scope"},"stable":{"mean_sessions":261.6204,"mcse_sessions":0.3929,"p90_sessions":294,"saved_percent":37.7094,"combined":4989,"wrong_anywhere":0,"early_yes":4987,"early_open":0,"cap_yes":2,"cap_open":11,"miss_on_release":10,"scope":"in_scope"}},"medium_discordance-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":4785,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":4785,"cap_open":215,"miss_on_release":14,"scope":"in_scope"},"completion":{"mean_sessions":419.9352,"mcse_sessions":0.0108,"p90_sessions":420,"saved_percent":0.0154,"combined":4785,"wrong_anywhere":0,"early_yes":9,"early_open":27,"cap_yes":4776,"cap_open":188,"miss_on_release":13,"scope":"in_scope"},"stable":{"mean_sessions":314.2926,"mcse_sessions":0.5228,"p90_sessions":378,"saved_percent":25.1684,"combined":4841,"wrong_anywhere":0,"early_yes":4802,"early_open":0,"cap_yes":39,"cap_open":159,"miss_on_release":8,"scope":"in_scope"}},"high_discordance-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":4100,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":4100,"cap_open":900,"miss_on_release":4,"scope":"in_scope"},"completion":{"mean_sessions":419.5224,"mcse_sessions":0.034,"p90_sessions":420,"saved_percent":0.1137,"combined":4100,"wrong_anywhere":0,"early_yes":0,"early_open":220,"cap_yes":4100,"cap_open":680,"miss_on_release":4,"scope":"in_scope"},"stable":{"mean_sessions":382.1778,"mcse_sessions":0.3719,"p90_sessions":420,"saved_percent":9.0053,"combined":4274,"wrong_anywhere":0,"early_yes":4160,"early_open":0,"cap_yes":114,"cap_open":726,"miss_on_release":11,"scope":"in_scope"}},"weak_switch-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":457,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":457,"cap_open":4543,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":414.3492,"mcse_sessions":0.0896,"p90_sessions":420,"saved_percent":1.3454,"combined":457,"wrong_anywhere":0,"early_yes":0,"early_open":2578,"cap_yes":457,"cap_open":1965,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":414.7194,"mcse_sessions":0.281,"p90_sessions":420,"saved_percent":1.2573,"combined":599,"wrong_anywhere":0,"early_yes":526,"early_open":0,"cap_yes":73,"cap_open":4401,"miss_on_release":0,"scope":"in_scope"}},"advantage-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":5000,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":5000,"cap_open":0,"miss_on_release":22,"scope":"in_scope"},"completion":{"mean_sessions":411.4212,"mcse_sessions":0.0269,"p90_sessions":411,"saved_percent":2.0426,"combined":5000,"wrong_anywhere":0,"early_yes":4766,"early_open":0,"cap_yes":234,"cap_open":0,"miss_on_release":1,"scope":"in_scope"},"stable":{"mean_sessions":253.6884,"mcse_sessions":0.1254,"p90_sessions":252,"saved_percent":39.598,"combined":5000,"wrong_anywhere":0,"early_yes":5000,"early_open":0,"cap_yes":0,"cap_open":0,"miss_on_release":23,"scope":"in_scope"}},"tie-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":378.546,"mcse_sessions":0.0473,"p90_sessions":378,"saved_percent":9.87,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":5000,"cap_yes":0,"cap_open":0,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"}},"boundary-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":390.1074,"mcse_sessions":0.1511,"p90_sessions":399,"saved_percent":7.1173,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":4999,"cap_yes":0,"cap_open":1,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"}},"missing-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":406.5072,"mcse_sessions":0.0821,"p90_sessions":411,"saved_percent":3.2126,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":5000,"cap_yes":0,"cap_open":0,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"}},"reversal-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":0,"cap_yes":0,"cap_open":5000,"miss_on_release":0,"scope":"in_scope"},"completion":{"mean_sessions":384.6192,"mcse_sessions":0.138,"p90_sessions":399,"saved_percent":8.424,"combined":0,"wrong_anywhere":0,"early_yes":0,"early_open":5000,"cap_yes":0,"cap_open":0,"miss_on_release":0,"scope":"in_scope"},"stable":{"mean_sessions":210.0,"mcse_sessions":0.0,"p90_sessions":210,"saved_percent":50.0,"combined":0,"wrong_anywhere":5000,"early_yes":5000,"early_open":0,"cap_yes":0,"cap_open":0,"miss_on_release":5000,"scope":"invalid_drift"}},"same_day-420":{"fixed":{"mean_sessions":420.0,"mcse_sessions":0.0,"p90_sessions":420,"saved_percent":0.0,"combined":0,"wrong_anywhere":9,"early_yes":0,"early_open":0,"cap_yes":9,"cap_open":4991,"miss_on_release":9,"scope":"invalid_dependence"},"completion":{"mean_sessions":383.6352,"mcse_sessions":0.1434,"p90_sessions":399,"saved_percent":8.6583,"combined":0,"wrong_anywhere":9,"early_yes":0,"early_open":4966,"cap_yes":9,"cap_open":25,"miss_on_release":9,"scope":"invalid_dependence"},"stable":{"mean_sessions":419.2674,"mcse_sessions":0.1311,"p90_sessions":420,"saved_percent":0.1744,"combined":0,"wrong_anywhere":35,"early_yes":34,"early_open":0,"cap_yes":1,"cap_open":4965,"miss_on_release":35,"scope":"invalid_dependence"}}},"reps":5000,"times":{"250":[100,125,150,175,200,225,237,245,250],"420":[168,210,252,294,336,378,399,411,420]},"audit":{"published":[[310,250],[420,330],[520,420],[null,950]],"fresh":[[310,250],[420,330],[520,430],[null,900]],"max_change_pp":2.05,"case":"weak_switch","rule":"scaled","sessions":700,"joint_diagnostic_pp":4.012509874111299}}</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const db = JSON.parse(byId('data').textContent);
+const fmt = (n,dec=0) => n.toLocaleString('it-IT',{minimumFractionDigits:dec,maximumFractionDigits:dec,useGrouping:true});
+const labels = {fixed:'Piano fisso',completion:'Esito vincolato',stable:'Media stabile'};
+const spec = {
+  switch:'SmolVLA ha un vantaggio di 30 punti al centro. ACT ha lo stesso vantaggio ai lati. In metà delle coppie riesce una sola policy.',
+  medium_discordance:'Vantaggi di 30 punti al centro per SmolVLA e ai lati per ACT. Nel 65% delle coppie riesce una sola policy.',
+  high_discordance:'Vantaggi di 30 punti al centro per SmolVLA e ai lati per ACT. Nell’80% delle coppie riesce una sola policy.',
+  weak_switch:'I vantaggi al centro per SmolVLA e ai lati per ACT scendono a 20 punti. In metà delle coppie riesce una sola policy.',
+  advantage:'SmolVLA ha un vantaggio di 25 punti su tutte le pose. In metà delle coppie riesce una sola policy.',
+  tie:'Lo stesso tasso di successo per le due policy in entrambe le regioni. In metà delle coppie riesce una sola policy.',
+  boundary:'Il vantaggio di SmolVLA è sempre di 5 punti, proprio il limite da superare per esprimere una preferenza.',
+  missing:'SmolVLA ha un vantaggio di 25 punti. Nel 40% dei casi in cui riesce solo SmolVLA, il suo esito va perso. Ogni esito ignoto resta nel denominatore.',
+  reversal:'Nella prima metà SmolVLA ha un vantaggio atteso di 50 punti. Nella seconda il vantaggio passa ad ACT. L’effetto medio sul piano è zero.',
+  same_day:'In media le policy si equivalgono. Cinque sessioni consecutive condividono un effetto di giornata di +40 o −40 punti.'
+};
+function draw(){
+  const name=byId('scenario').value, cap=Number(byId('cap').value);
+  const rows=db.cases[name+'-'+cap];
+  byId('desc').textContent=spec[name];
+  byId('scale').textContent='Sessioni medie su '+cap+' disponibili · '+fmt(cap*8)+' tentativi massimi';
+  let bars='',table='',extra='';
+  for(const [key,label] of Object.entries(labels)){
+    const row=rows[key], flag=row.scope!=='in_scope';
+    bars+='<div class="bar '+key+'"><div class="row"><strong>'+label+'</strong><span class="kpi">'+fmt(row.mean_sessions,2)+'</span></div>'+
+      '<div class="track" aria-hidden="true"><i style="width:'+(100*row.mean_sessions/cap)+'%"></i></div>'+
+      '<div class="row muted"><span>'+fmt(row.mean_sessions*8,1)+' tentativi medi</span><span class="'+(flag?'no':'')+'">'+
+      (flag?'Ipotesi violata':key==='fixed'?'Riferimento':fmt(row.saved_percent,row.saved_percent>0 && row.saved_percent<0.2?3:2)+'% in meno')+'</span></div></div>';
+    table+='<tr><td>'+label+(flag?' *':'')+'</td><td>'+fmt(row.combined)+'</td><td>'+fmt(row.wrong_anywhere)+'</td><td>'+fmt(db.reps-row.combined-row.wrong_anywhere)+'</td></tr>';
+    extra+='<div><h3>'+label+'</h3><p>Chiusure anticipate con decisione <b>'+fmt(row.early_yes)+'</b><br>Chiusure anticipate senza decisione <b>'+fmt(row.early_open)+'</b><br>Al limite del piano <b>'+fmt(row.cap_yes+row.cap_open)+'</b></p><p>90° percentile <b>'+row.p90_sessions+'</b> sessioni<br>Errore standard <b>'+fmt(row.mcse_sessions,3)+'</b> sessioni</p></div>';
+  }
+  byId('bars').innerHTML=bars;
+  byId('results').innerHTML=table;
+  byId('breakdown').innerHTML=extra;
+  byId('looks').textContent='Controlli alla fine delle sessioni '+db.times[cap].join(', ')+'. Ogni regola vede gli stessi dati fino alla propria interruzione.';
+  const take=byId('take');
+  take.className=rows.stable.scope==='in_scope'?'note':'note alert';
+  take.textContent=({
+    reversal: cap===420?'* La media cambia nel tempo. La regola che la presume stabile esprime una preferenza ingiustificata rispetto al piano intero in tutti i 5.000 esperimenti alla sessione 210.':'* La media cambia nel tempo. Qui nessuna regola decide. Imposta 420 sessioni per vedere il rischio di presumere la stabilità.',
+    same_day:'* Tutte e tre le regole ignorano la dipendenza fra sessioni. I risultati mostrano il rischio di contare più volte la stessa giornata. Per questo scenario occorre riprogettare l’analisi per giornate.',
+    tie:'La regola con esito vincolato evita in media '+fmt(cap-rows.completion.mean_sessions,1)+' sessioni. Chiude quando i dati residui non possono più sostenere una preferenza.',
+    boundary:'Nessuna regola esprime una preferenza. Il margine di 5 punti va superato in senso stretto.',
+    missing:'Le informazioni perse impediscono di concludere in tutte le repliche. Raccogliere altri dati con lo stesso difetto può lasciare aperto il confronto.',
+    weak_switch:'La distanza dal margine si riduce. Anche con 420 sessioni la regola che presume la stabilità conclude correttamente in meno del 12% degli esperimenti.',
+    switch:cap===420?'Il risparmio del 37,71% richiede una media stabile e si misura sulle 420 sessioni. Le 261,62 sessioni medie superano il piano fisso da 250, che decide correttamente meno spesso.':'Il piano fisso decide correttamente nell’83,24% dei casi. Con la stessa soglia massima, la regola che presume una media stabile si ferma dopo 227,62 sessioni in media.',
+    medium_discordance:cap===420?'Il piano fisso e la regola con esito vincolato decidono correttamente nel 95,7% dei casi. La seconda fa risparmiare in media meno di una sessione.':'La discordanza riduce la precisione. Meno del 3% delle repliche arriva a una decisione con qualsiasi regola.',
+    high_discordance:cap===420?'Il piano fisso decide correttamente nell’82% dei casi. La replica separata di 01D colloca la prima soglia prudente a 430 sessioni.':'Con 250 sessioni nessuna procedura risolve questo scenario. Fermarsi per impossibilità evita alcune sessioni, senza recuperare precisione.',
+    advantage:'Quando la stessa policy ha un vantaggio in entrambe le regioni, possiamo concludere anche senza un cambio di preferenza.'
+  })[name];
+}
+byId('crossings').innerHTML=['Discordanza 50%','Discordanza 65%','Discordanza 80%','Effetto debole'].map((name,i)=>'<tr><td>'+name+'</td><td>'+db.audit.published[i][1]+'</td><td>'+db.audit.fresh[i][1]+'</td></tr>').join('');
+for(const id of ['scenario','cap']) byId(id).addEventListener('change',draw);
+byId('show').addEventListener('click',()=>{
+  byId('scenario').value='reversal';
+  byId('cap').value='420';
+  draw();
+  byId('scenario').focus({preventScroll:true});
+  byId('confronto').scrollIntoView();
+});
+draw();
+
+</script>
+</body></html>

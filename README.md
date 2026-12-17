@@ -6,11 +6,19 @@ This public research archive from [OpenRGD](https://openrgd.org/vla) examines ho
 
 ## Latest study
 
+[**Can we stop an ACT versus SmolVLA comparison early?**](researches/01e-adaptive-design/) · Opened 17 December 2026
+
+A separate calculation of 392 planning results moved two sample-size thresholds. Across 100,000 synthetic schedules, one early stopping rule preserved the fixed plan’s decision at both workload endpoints. A faster rule relied on a stable expected advantage and failed when that advantage reversed. The [independent review](researches/01e-adaptive-design/reviewer.md) remains open.
+
+[Browse the research index](researches/) · [Quaderno 01E in italiano](researches/01e-adaptive-design/#quaderno-in-italiano)
+
+## Experimental efficiency
+
 [**Can we cut the cost of choosing between ACT and SmolVLA?**](researches/01d-experimental-efficiency/) · 17 December 2026
 
 Under three synthetic scenarios with the same regional advantages, changing the statistical rule reduced the first qualifying budget by about one fifth. The number of pairs where just one policy succeeded mattered more. The [methods review](researches/01d-experimental-efficiency/review.md) explains when that saving applies and why a small rehearsal cannot determine a physical sample size.
 
-[Browse the research index](researches/) · [Quaderno 01D in italiano](researches/01d-experimental-efficiency/#quaderno-in-italiano)
+[Quaderno 01D in italiano](researches/01d-experimental-efficiency/#quaderno-in-italiano)
 
 ## Proposed experiment
 
@@ -38,13 +46,14 @@ In a comparison of π₀.₅ and Wall-X, changing the share of precision placeme
 
 ## Reproduce the analyses
 
-From the repository root, run these commands with Python 3.9 or later. All four scripts use the standard library and run offline. Keep the 01C directory in place for 01D. For the last two studies, append `--quick` to skip regenerating the Monte Carlo counts.
+From the repository root, run these commands with Python 3.9 or later. All five scripts use the standard library and run offline. Keep the 01C and 01D directories in place for the later studies. For the last three studies, append `--quick` to skip regenerating the Monte Carlo counts.
 
 ```sh
 python3 researches/01a-so101-task-mix/reproduce.py
 python3 researches/01b-state-of-the-art/reproduce.py
 python3 -B researches/01c-experimental-design/reproduce.py
 python3 -B researches/01d-experimental-efficiency/reproduce.py --workers 4
+python3 -B researches/01e-adaptive-design/reproduce.py --workers 4
 ```
 
 For background on the robot and its evaluation protocol, see the [OpenRGD SO-101 evaluation](https://openrgd.org/lerobot/so101-evaluation). Each note identifies which results come from other authors, which calculations we performed and which experiments remain proposals.
