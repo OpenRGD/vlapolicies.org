@@ -6,11 +6,19 @@ This public research archive from [OpenRGD](https://openrgd.org/vla) examines ho
 
 ## Latest study
 
+[**Can we cut the cost of choosing between ACT and SmolVLA?**](researches/01d-experimental-efficiency/) · 17 December 2026
+
+Under three synthetic scenarios with the same regional advantages, changing the statistical rule reduced the first qualifying budget by about one fifth. The number of pairs where just one policy succeeded mattered more. The [methods review](researches/01d-experimental-efficiency/review.md) explains when that saving applies and why a small rehearsal cannot determine a physical sample size.
+
+[Browse the research index](researches/) · [Quaderno 01D in italiano](researches/01d-experimental-efficiency/#quaderno-in-italiano)
+
+## Proposed experiment
+
 [**How much evidence would justify a choice between ACT and SmolVLA?**](researches/01c-experimental-design/) · 17 December 2026
 
 Twenty attempts per policy give only five sessions in our proposed four-pose design. Even a perfect run cannot settle the comparison under the chosen statistical rule. Our [offline validation](researches/01c-experimental-design/protocol.md) examines nine synthetic scenarios, including missing outcomes, a change in the preferred policy and an error caused by counting the same sessions repeatedly.
 
-[Browse the research index](researches/) · [Quaderno 01C in italiano](researches/01c-experimental-design/#quaderno-in-italiano)
+[Quaderno 01C in italiano](researches/01c-experimental-design/#quaderno-in-italiano)
 
 ## Prior evidence
 
@@ -30,12 +38,13 @@ In a comparison of π₀.₅ and Wall-X, changing the share of precision placeme
 
 ## Reproduce the analyses
 
-From the repository root, run these commands with Python 3.9 or later. All three scripts use the standard library and run offline.
+From the repository root, run these commands with Python 3.9 or later. All four scripts use the standard library and run offline. Keep the 01C directory in place for 01D. For the last two studies, append `--quick` to skip regenerating the Monte Carlo counts.
 
 ```sh
 python3 researches/01a-so101-task-mix/reproduce.py
 python3 researches/01b-state-of-the-art/reproduce.py
 python3 -B researches/01c-experimental-design/reproduce.py
+python3 -B researches/01d-experimental-efficiency/reproduce.py --workers 4
 ```
 
 For background on the robot and its evaluation protocol, see the [OpenRGD SO-101 evaluation](https://openrgd.org/lerobot/so101-evaluation). Each note identifies which results come from other authors, which calculations we performed and which experiments remain proposals.

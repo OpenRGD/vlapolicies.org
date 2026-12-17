@@ -4,6 +4,7 @@
 
 | ID | Question | Evidence | Date |
 | --- | --- | --- | --- |
+| [VLA-POLICIES-01D](01d-experimental-efficiency/) | How do paired disagreements and session costs change the required budget? | Synthetic design comparison, sample-size analysis and critical review | 2026-12-17 |
 | [VLA-POLICIES-01C](01c-experimental-design/) | How much evidence would justify a choice between ACT and SmolVLA? | Paired design, statistical protocol and synthetic validation | 2026-12-17 |
 | [VLA-POLICIES-01B](01b-state-of-the-art/) | Can starting position change the policy choice when every attempt counts? | Targeted review of 24 works and three reanalyses | 2026-12-17 |
 | [VLA-POLICIES-01A](01a-so101-task-mix/) | How much must the task mix change to reverse a policy comparison on the SO-101? | Exploratory reanalysis of three preprints | 2026-12-17 |
