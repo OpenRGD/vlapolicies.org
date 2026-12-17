@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLA Policies · Quando cambia la scelta? · Ricerca 01B</title>
+<style>
+
+:root{--ink:#172e35;--dim:#4d6265;--deep:#11363b;--green:#00695c;--orange:#ab4326;--line:#cbd6d1;--bg:#f4f4ee;--paper:#fffefa;--mono:ui-monospace,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1080px,91vw);margin:auto}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid var(--ink)}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{color:var(--orange)}
+.brand{display:flex;align-items:center;gap:10px;font-size:19px;letter-spacing:-.7px;font-weight:700}
+.mark{width:26px;height:26px;display:inline-grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:3px;transform:skew(-12deg)}
+.mark i{height:60%;background:var(--green)}.mark i:nth-child(2){height:100%}.mark i:last-child{height:80%;background:var(--orange)}
+.mono,.num,.tag,small{font:600 11px/1.4 var(--mono);letter-spacing:1.04px;text-transform:uppercase}
+.tag,.num{color:var(--green)}
+.hero{padding:38px 0 30px;display:grid;grid-template-columns:1.45fr 1fr;gap:35px;align-items:end}
+h1,h2,.big{font-family:Georgia,"Times New Roman",serif;font-weight:400;margin:0;line-height:1.04;letter-spacing:-.04em}
+h1{font-size:clamp(39px,5vw,63px);margin-top:11px;text-wrap:balance}
+h2{font-size:clamp(29px,3.8vw,41px);line-height:1.13}
+h3{font-size:20px;letter-spacing:-.04em;line-height:1.22;margin:0 0 9px}
+p{margin:0 0 .75em}p:last-child{margin-bottom:0}
+.lede{font-size:18px;line-height:1.48}
+.muted,.footnote,.note{color:var(--dim);font-size:14px;line-height:1.55}
+section{margin-bottom:36px}
+.paper{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.intro{padding:20px 26px;background:var(--deep);color:#fff}
+.intro a,.intro .mono{color:#c4e7d9}
+.intro h3{margin:4px 0 0;font-size:23px}
+.layout{display:grid;grid-template-columns:1fr 1.15fr}
+.side,.figure,.pad{padding:25px 26px}
+.side{border-right:1px solid var(--line)}
+.label{font-weight:bold;font-size:16px}
+#percent{font:600 24px/1.1 var(--mono);color:var(--green)}
+input[type=range]{width:100%;margin:12px 0 1px;accent-color:var(--green);height:24px;cursor:pointer}
+button{color:var(--ink);background:transparent;cursor:pointer;font:600 13px/1.25 Arial,sans-serif;border:1px solid #aebfb7;border-radius:4px;padding:8px 11px}
+button:hover,button[aria-pressed=true]{color:#fff;background:var(--deep);border-color:var(--deep)}
+:focus-visible{outline:3px solid #b96616;outline-offset:3px}
+.buttons{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0 16px}
+.results{padding:15px 0 2px;border-top:1px solid var(--line);display:flex;gap:32px}
+.big{font-size:clamp(32px,3.5vw,44px);line-height:1.13}
+.green{color:var(--green)}.red{color:var(--orange)}.bold{font-weight:bold}
+.verdict{margin-top:10px;font-size:15px}
+.figure{align-self:center}
+svg{display:block;width:100%;height:auto;font-family:Arial,sans-serif}
+.figure .footnote{margin:4px 0 0}
+.note{padding:16px 26px;background:#e8f1ec;border-top:1px solid var(--line);color:#244d49}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:15px 26px;font-size:14px;font-weight:700}summary::marker{color:var(--green)}
+.dcontent{padding:0 26px 23px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.35;table-layout:auto}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:9px 5px}
+th{font-size:12px;color:var(--dim)}th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}
+tbody tr:last-child td{border-bottom:none}
+tfoot{font-weight:700}
+td{text-wrap:pretty}
+.tbl{margin:12px 0}
+.sep{border-top:1px solid #9aaba7;padding-top:24px}
+.num{margin:0 0 8px;display:block}
+.duo,.trio{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.trio{grid-template-columns:repeat(3,1fr)}
+.duo .paper,.trio>div{padding:22px}
+
+h1{font-size:clamp(38px,5.2vw,66px)}
+h2{max-width:24em;text-wrap:pretty}
+.hero{align-items:center}.hero>div,.layout>*,.duo>*,.trio>*,.refs>*{min-width:0}
+a{text-decoration-thickness:1px}.small{font-size:13px}.lede{margin-top:12px}
+h4{margin:0 0 7px;font-size:17px}
+input[type=search]{width:100%;margin-top:6px;border:1px solid #80968e;border-radius:4px;padding:12px;font:inherit;background:var(--paper);color:var(--ink)}
+.ticks,.pointrow{display:grid;grid-template-columns:37px 1fr 93px;gap:12px;align-items:center}
+.ticks,.pointrow .nums,.pointrow .pid{font:13px var(--mono)}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--dim)}
+.pointrow{height:27px}.ticks{margin-bottom:5px}
+.track{height:100%;position:relative;background:linear-gradient(to right,#dee6e1 1px, transparent 1px) left/25% 100%;border-right:1px solid #dee6e1}
+.span{position:absolute;background:#92a7a5;height:2px;top:calc(50% - 1px)}
+.shape{width:10px;height:10px;display:inline-block;background:var(--green);border-radius:50%}
+.shape.b{background:var(--orange);border-radius:1px}
+.track .shape{position:absolute;top:50%;transform:translate(-50%,-50%)}
+.pair{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.nums{display:flex;justify-content:space-between}.nums b,.nums span{width:42px;text-align:right}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:6px 0 14px}
+.legend i{margin-right:5px}.results{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.verdict{margin:10px 0 8px;padding:10px 0;border-bottom:1px solid var(--line)}
+.budget{padding-top:16px;margin-top:12px;border-top:1px solid var(--line)}
+.budget h4{font-size:15px}.figcap{margin-top:12px;font-size:13px;color:var(--dim)}
+input[type=range]{margin:12px 0 4px}.duo .paper{display:flex;flex-direction:column}
+.meter{display:flex;gap:12px;align-items:center}.meter .big{flex-shrink:0;font-size:34px}
+.scale{height:7px;background:#d7e2db;border-radius:6px;overflow:hidden}.scale span{display:block;height:100%;background:var(--green)}
+.scale span.b{background:var(--orange)}
+.band{border-top:1px solid var(--line);margin:14px 0 0;padding-top:14px}
+p.small{line-height:1.55}.thin{font-size:15px;line-height:1.57}
+.sens{margin-top:auto;padding-top:14px}
+.statement{background:var(--deep);color:#fff;padding:26px 28px;border-radius:8px}.statement .num,.statement a{color:#c4e7d9}
+.statement p{max-width:59em}.statement b{color:#eaf1b6}
+.trio{margin-top:15px;gap:12px}
+.trio>div{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:18px}
+.trio h3{margin:8px 0}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.find{display:grid;grid-template-columns:1fr minmax(200px,33%);align-items:end;gap:14px;margin:21px 0 12px}
+.refs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ref{padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+.ref a{display:block;font-weight:700;line-height:1.22;margin:6px 0;text-decoration:none}
+.ref a:hover{text-decoration:underline}.ref .muted{font-size:12px}
+.ref p{font-size:14px;margin-top:7px}.meta{border-top:1px solid var(--line);padding-top:8px}
+#found{margin:12px 0}.tab{overflow:auto}
+.side .big{font-size:clamp(30px,3.8vw,42px)}
+.narrow{max-width:56em}
+[hidden]{display:none!important}
+@media(max-width:860px){.hero,.layout,.trio,.duo{grid-template-columns:1fr}.side{border-right:none;border-bottom:1px solid var(--line)}.hero{gap:4px}.hero h1{max-width:16em}.budget{margin-top:10px}.hero{padding:24px 0}.trio>div{padding:14px}.trio h3{margin:0 0 4px}.find{grid-template-columns:1fr}.intro h3{font-size:21px}}
+@media(max-width:640px){.refs{grid-template-columns:1fr}.side,.figure,.intro,.note,.duo .paper,.statement,.dcontent{padding:17px}.buttons,.legend{gap:6px}.dcontent{padding-top:0}.ticks,.pointrow{grid-template-columns:33px 1fr 79px;gap:8px}.nums b,.nums span{width:38px}.pointrow .pid,.pointrow .nums{font-size:12px}.shape{height:8px;width:8px}.legend{font-size:12px;gap:14px}button{padding:9px;font-size:12px}.lede{font-size:16px}summary{padding:14px 17px}td,th{font-size:12px}.duo{gap:10px}.pointrow{height:25px}section{margin-bottom:24px}.intro{gap:8px}header{gap:7px;padding:15px 0}.brand{font-size:18px}.mono,.num,.tag{font-size:10px}.trio{margin-top:10px}}
+@media print{@page{size:A4;margin:13mm}body{background:white;font-size:10pt}main,header,footer{width:100%}*{print-color-adjust:exact}h1{font-size:29pt}h2{font-size:20pt}.hero{padding:16px 0}.hero,.layout,.duo,.refs{grid-template-columns:1fr 1fr}.side,.figure,.intro,.statement,.duo .paper,.ref,.note{padding:12px}.pointrow{height:22px}.layout,.paper,.ref,.trio>div{break-inside:avoid}.noprint,.find,button,input{display:none!important}.lede{font-size:12pt}.small,.thin,.muted,.note,.figcap,.ref p{font-size:9pt}.intro h3{font-size:13pt}.ticks,.pointrow{grid-template-columns:31px 1fr 80px;gap:8px}#scenari,#fonti{break-before:page}.trio{grid-template-columns:repeat(3,1fr)}section{margin-bottom:18px}.trio h3{font-size:13pt}}
+@media(max-width:360px){.dcontent{padding:0 10px 12px}.tab td,.tab th{font-size:11px;padding:7px 2px}.tab table{table-layout:fixed}.tab th{overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> VLA Policies</div><div class="mono">Quaderno 01B &nbsp; / &nbsp; 17 dicembre 2026</div></header>
+<main>
+<div class="hero">
+<div><span class="tag">OpenRGD &nbsp; · &nbsp; Stato dell’arte sul SO-101</span>
+<h1>E se il braccio resta fermo?</h1></div>
+<div><p class="lede">SmolVLA completa 56 trasferimenti. La sua percentuale di successo passa dal 28% al 52,83% se contiamo soltanto le prove in cui il robot si muove.</p>
+<p class="muted">24 lavori esaminati &nbsp; · &nbsp; 3 confronti ricalcolati<br>Dati pubblicati da altri gruppi. Nessuna nuova prova fisica.</p>
+<a class="small" href="#fonti">Consulta le fonti e il metodo ↓</a></div>
+</div>
+<noscript>Per esplorare i grafici serve JavaScript. Le tabelle complete sono disponibili nel README dello studio.</noscript>
+<section class="paper">
+<div class="intro row"><div><div class="mono">01 &nbsp; / &nbsp; Quali tentativi contano?</div><h3>Una pallina, un cestino e dieci configurazioni</h3></div><a class="small" href="https://arxiv.org/pdf/2610.37170v1#page=30">Cowling · Tabelle 6, 7, 9 e 18 ↗</a></div>
+<div class="layout"><div class="side">
+<h4>Il denominatore</h4>
+<div class="buttons" role="group" aria-label="Tentativi considerati"><button id="all" aria-pressed="true">Tutti i tentativi</button><button id="start" aria-pressed="false">Solo con movimento</button></div>
+<div class="results" aria-live="polite">
+<div class="green"><b>SmolVLA</b><div class="big" id="srate">28%</div><div id="scount" class="small">56 su 200</div></div>
+<div class="red"><b>ACT</b><div class="big" id="arate">51%</div><div id="acount" class="small">102 su 200</div></div>
+</div>
+<div id="delta" class="verdict bold" aria-live="polite"></div><p class="thin" id="question"></p>
+<div class="budget"><h4>Quale domanda interessa in laboratorio?</h4>
+<p class="muted">Per scegliere una configurazione conta quante consegne riescono dall’inizio. Per capire dove si blocca il robot è utile misurare anche le fasi successive all’avvio.</p></div>
+</div><div class="figure">
+<div class="label">Consegne riuscite per configurazione</div>
+<div class="legend"><span><i class="shape"></i>SmolVLA</span><span><i class="shape b"></i>ACT</span><span>valori in %</span></div>
+<div class="ticks" aria-hidden="true"><span>Posa</span><div class="axis"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div><span class="nums"><b class="green">VLA</b><b class="red">ACT</b></span></div>
+<div id="chart"></div>
+<p class="figcap" id="caption"></p>
+</div></div>
+<div class="note"><b>La prova N01.</b> Su 20 tentativi SmolVLA parte 10 volte e ne completa 8. ACT parte 20 volte e ne completa 9. Il risultato di SmolVLA è quindi 80% dopo la partenza e 40% sull’intero lavoro. ACT resta al 45%.</div>
+<details><summary>Controlla i conteggi e le ipotesi</summary><div class="dcontent">
+<p class="thin">Nello studio il movimento richiede uno spostamento di almeno 60° di un’articolazione. Sulle dieci scene comuni N00–N09, il disegno prevede 20 prove per policy e scena. La tabella 18 dà per SmolVLA i soli avvii. Ripristiniamo il denominatore previsto dal disegno e riscontriamo i totali con le tabelle 6, 7 e 9. Le 100 prove aggiuntive di ACT su altre posizioni restano escluse.</p>
+<div class="tab"><table class="tbl"><thead><tr><th>Scena</th><th>Tentativi per policy</th><th>Avvii SmolVLA</th><th>Riuscite SmolVLA</th><th>Riuscite ACT</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="muted">I 106 avvii attribuiscono più peso alle scene in cui SmolVLA parte spesso. Dando lo stesso peso alle dieci percentuali condizionate si ottiene 53,83%. L’autore segnala possibili errori nell’ordine delle scene in due blocchi. Le prove sono avvenute in giorni diversi e con luce diversa.</p>
+<p class="muted">Le stesse prove raggruppate per quantità di dati raccontano un altro aspetto. Con 50 dimostrazioni SmolVLA conclude 21 prove su 40 e ACT 18. Con 100 dimostrazioni i risultati sono 14 e 37 su 40. Le due tabelle non permettono di sapere quante volte ciascuna policy abbia avuto successo in N01 con 50 dimostrazioni.</p>
+</div></details>
+</section>
+<section class="sep" id="scenari">
+<span class="num">02 &nbsp; / &nbsp; Distribuzione del lavoro</span>
+<h2>Quando si inverte il risultato?</h2>
+<p class="lede narrow">Nei due studi seguenti modifica la frequenza delle attività. Ogni grafico usa esclusivamente i dati di un singolo studio.</p>
+<div class="duo">
+<article class="paper"><div class="tag">A &nbsp; / &nbsp; Posizioni nuove</div>
+<h3 class="cardhead">Trasferire un mattoncino</h3>
+<p class="thin">Il robot lo ha già visto in quella posizione durante l’addestramento? Una posizione laterale può anche essere familiare.</p>
+<div class="sens"><div class="meter"><label for="novel" class="label">Quota di posizioni nuove</label><output class="big" id="nshare" for="novel"></output></div>
+<input type="range" min="0" max="100" step="1" value="50" id="novel">
+<div class="pair small"><span>Solo note</span><span>Solo nuove</span></div>
+<div class="band" id="nscore" aria-live="polite"></div>
+<p class="small">Il vantaggio di SmolVLA scende da 20 a 10 punti. Rimane positivo per ogni combinazione delle due righe. Le percentuali dello studio sono aggregate.</p>
+<a class="small" href="https://arxiv.org/pdf/2506.01844v1#page=11">Shukor e colleghi · Tabella 4 ↗</a></div></article>
+<article class="paper"><div class="tag">B &nbsp; / &nbsp; Compiti con conteggio</div>
+<h3 class="cardhead">Ripetere un gesto un numero preciso di volte</h3>
+<p class="thin">Tre compiti su dieci richiedono di contare i gesti. Alle altre sette attività assegniamo in parti uguali il peso residuo.</p>
+<div class="sens"><div class="meter"><label for="counting" class="label">Quota con conteggio</label><output class="big" id="cshare" for="counting"></output></div>
+<input type="range" min="0" max="1100" step="1" value="330" id="counting" aria-describedby="hint">
+<div class="pair"><button id="original">Studio · 30%</button><button id="tie">Pareggio · 68,18%</button></div>
+<div class="band" id="cscore" aria-live="polite"></div>
+<p id="hint" class="small">SmolVLA e ACT registrano 38 e 23 successi su 105 nelle prime sette attività, 6 e 9 su 45 nelle altre tre. Ogni attività ha lo stesso peso nel proprio gruppo.</p>
+<a class="small" href="https://arxiv.org/html/2605.20774v2">VLA-REPLICA · Tabelle 3 e 4 ↗</a></div></article>
+</div>
+<p class="muted" style="margin-top:12px">I conteggi di B sono ricostruiti dalle medie arrotondate su 15 prove per compito. Il pareggio a 15/22 dipende dai pesi scelti dopo aver letto i risultati. Un successo di SmolVLA in meno o in più nei compiti con conteggio lo porta al 61,64% o al 76,27%. Questo calcolo misura la sensibilità a un esito, senza stimare un intervallo di confidenza.</p>
+</section>
+<section>
+<div class="statement"><div class="num">03 &nbsp; / &nbsp; L’esperimento che manca</div>
+<h2>Se il lavoro si sposta verso il bordo del tavolo, quale policy conviene?</h2>
+<p class="lede">La domanda resta aperta per <b>due versioni fisse di ACT e SmolVLA sincrona sullo stesso SO-101</b>. L’obiettivo è distinguere le condizioni in cui i dati sostengono una scelta da quelle in cui serve più evidenza.</p>
+<p class="small">Proposta basata sul <a href="https://openrgd.org/research/so101-embodiment-lab/protocol.json">protocollo di OpenRGD</a>. Il confronto <a href="https://openrgd.org/research/so101-embodiment-lab/evidence.json">SO101-X103</a> non ha ancora risultati verificati.</p></div>
+<div class="trio"><div><h3>Stessa scena</h3><p class="thin">Abbinare le pose tramite immagini di controllo. Misurare visibilità e distanza dalle dimostrazioni. Alternare l’ordine in più sessioni.</p></div><div><h3>Tutti i tentativi</h3><p class="thin">Contare anche mancate partenze, scadenze e arresti. Segnalare le prove con esito ignoto. Conservare per ogni coppia gli esiti delle due policy.</p></div><div><h3>Decisione esplicita</h3><p class="thin">Fissare prima la differenza che conta. Se l’incertezza consente esiti opposti, lasciare aperta la scelta. Le 20 prove minime del protocollo non garantiscono la precisione necessaria.</p></div></div>
+</section>
+<section class="sep" id="fonti">
+<div class="num">04 &nbsp; / &nbsp; Stato dell’arte</div>
+<h2>Le 24 fonti della ricerca</h2>
+<p class="thin narrow" style="margin-top:10px">Rassegna mirata, aggiornata al 17 dicembre 2026. Alcuni lavori riusano prove già descritte da altri. Per esempio H03 rianalizza H02 e M08 riprende H05. I 24 documenti non costituiscono altrettanti esperimenti indipendenti.</p>
+<div class="find"><div class="tags" id="filters"><button data-cat="*" aria-pressed="true">Tutte</button><button data-cat="SO-101" aria-pressed="false">SO-101</button><button data-cat="Design" aria-pressed="false">Metodo</button><button data-cat="Benchmarks" aria-pressed="false">Benchmark</button><button data-cat="Execution" aria-pressed="false">Esecuzione</button></div>
+<div><label for="search" class="small bold">Cerca per tema, autore o gruppo</label><input id="search" type="search" placeholder="Es. Cowling, abbinamenti, DRIVE"></div></div>
+<p id="found" class="small" aria-live="polite"></p><div class="refs" id="list"></div>
+</section></main>
+<footer><span class="mono">VLA Policies &nbsp; / &nbsp; 01B</span><a class="small" href="https://github.com/OpenRGD/vlapolicies.org/tree/main/researches/01b-state-of-the-art">Metodo, dati e calcoli su GitHub ↗</a></footer>
+<script id="data" type="application/json">{"rows":[{"source":"H01","table":"4","axis":"novelty","cell":"familiar","group":"ID","unit":"reported_percent","act":"70","smolvla":"90","n_each":"","smolvla_started":""},{"source":"H01","table":"4","axis":"novelty","cell":"novel","group":"OOD","unit":"reported_percent","act":"40","smolvla":"50","n_each":"","smolvla_started":""},{"source":"H02","table":"18","axis":"layout","cell":"N00","group":"common_layout","unit":"completed","act":"8","smolvla":"3","n_each":"20","smolvla_started":"8"},{"source":"H02","table":"18","axis":"layout","cell":"N01","group":"common_layout","unit":"completed","act":"9","smolvla":"8","n_each":"20","smolvla_started":"10"},{"source":"H02","table":"18","axis":"layout","cell":"N02","group":"common_layout","unit":"completed","act":"15","smolvla":"6","n_each":"20","smolvla_started":"11"},{"source":"H02","table":"18","axis":"layout","cell":"N03","group":"common_layout","unit":"completed","act":"11","smolvla":"2","n_each":"20","smolvla_started":"11"},{"source":"H02","table":"18","axis":"layout","cell":"N04","group":"common_layout","unit":"completed","act":"8","smolvla":"8","n_each":"20","smolvla_started":"11"},{"source":"H02","table":"18","axis":"layout","cell":"N05","group":"common_layout","unit":"completed","act":"9","smolvla":"4","n_each":"20","smolvla_started":"6"},{"source":"H02","table":"18","axis":"layout","cell":"N06","group":"common_layout","unit":"completed","act":"12","smolvla":"11","n_each":"20","smolvla_started":"14"},{"source":"H02","table":"18","axis":"layout","cell":"N07","group":"common_layout","unit":"completed","act":"11","smolvla":"6","n_each":"20","smolvla_started":"11"},{"source":"H02","table":"18","axis":"layout","cell":"N08","group":"common_layout","unit":"completed","act":"9","smolvla":"5","n_each":"20","smolvla_started":"9"},{"source":"H02","table":"18","axis":"layout","cell":"N09","group":"common_layout","unit":"completed","act":"10","smolvla":"3","n_each":"20","smolvla_started":"15"},{"source":"H02","table":"6","axis":"budget","cell":"12","group":"demonstrations","unit":"completed","act":"1","smolvla":"2","n_each":"40","smolvla_started":""},{"source":"H02","table":"6","axis":"budget","cell":"25","group":"demonstrations","unit":"completed","act":"11","smolvla":"4","n_each":"40","smolvla_started":""},{"source":"H02","table":"6","axis":"budget","cell":"50","group":"demonstrations","unit":"completed","act":"18","smolvla":"21","n_each":"40","smolvla_started":""},{"source":"H02","table":"6","axis":"budget","cell":"100","group":"demonstrations","unit":"completed","act":"37","smolvla":"14","n_each":"40","smolvla_started":""},{"source":"H02","table":"6","axis":"budget","cell":"200","group":"demonstrations","unit":"completed","act":"35","smolvla":"15","n_each":"40","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"1","group":"other","unit":"rounded_proportion","act":"0.33","smolvla":"0.80","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"2","group":"other","unit":"rounded_proportion","act":"0.07","smolvla":"0.20","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"3","group":"other","unit":"rounded_proportion","act":"0.00","smolvla":"0.27","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"4","group":"other","unit":"rounded_proportion","act":"0.00","smolvla":"0.00","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"5","group":"other","unit":"rounded_proportion","act":"0.60","smolvla":"0.73","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"6","group":"other","unit":"rounded_proportion","act":"0.33","smolvla":"0.33","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"7","group":"other","unit":"rounded_proportion","act":"0.20","smolvla":"0.20","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"8","group":"counting","unit":"rounded_proportion","act":"0.27","smolvla":"0.00","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"9","group":"counting","unit":"rounded_proportion","act":"0.33","smolvla":"0.20","n_each":"15","smolvla_started":""},{"source":"H04","table":"4","axis":"task","cell":"10","group":"counting","unit":"rounded_proportion","act":"0.00","smolvla":"0.20","n_each":"15","smolvla_started":""}],"sources":[{"id":"H01","focus":"SO-101","year":"2025","authors_and_groups":"Shukor et al. · Hugging Face and collaborators","short_label":"SmolVLA","version_or_venue":"arXiv 2506.01844v1","url":"https://arxiv.org/abs/2506.01844v1","locator":"§4.1 and Table 4 with the adjacent evaluation text","what_it_supports":"Scores for ACT and SmolVLA in two placement regimes for a brick transfer.","limit_for_this_question":"Novelty relative to the training set does not identify a lateral region. Table 4 gives percentages without matched outcome cells.","lettura_it":"Posizioni note e nuove. La novità dipende dai dati usati per addestrare la policy."},{"id":"H02","focus":"SO-101","year":"2026","authors_and_groups":"Cowling · fysical.ai","short_label":"From 12 to 200 Demonstrations","version_or_venue":"arXiv 2610.37170v1","url":"https://arxiv.org/abs/2610.37170v1","locator":"§§3.2, 3.5–3.6, 4.1–4.3, 7 and Appendix E. Tables 6, 7, 9, 18","what_it_supports":"Ten common layouts for the main comparison. Start failures and completed tasks can be separated.","limit_for_this_question":"Budget pooling, stage-specific dates, possible layout slips and start-conditioned denominators constrain placement claims.","lettura_it":"Lo stesso robot può risultare più o meno efficace a seconda di quali tentativi entrano nel calcolo."},{"id":"H03","focus":"SO-101","year":"2026","authors_and_groups":"Cowling · fysical.ai","short_label":"Does Validation Loss Predict Real-Robot Success?","version_or_venue":"arXiv 2611.00283v1","url":"https://arxiv.org/abs/2611.00283v1","locator":"§§7.1–7.4 and 8.2, Figures 15–16","what_it_supports":"Recovers positions from the camera and relates outcomes to distance from training examples. Reuses H02 episodes.","limit_for_this_question":"Camera visibility and training coverage vary together. This is a linked analysis of the same campaign.","lettura_it":"Una posizione ai margini può essere meno visibile e meno presente nei dati. Misurare entrambi i fattori."},{"id":"H04","focus":"SO-101","year":"2026","authors_and_groups":"Huang et al. · UT Dallas, Intelligent Robotics and Vision Lab","short_label":"VLA-REPLICA","version_or_venue":"arXiv 2605.20774v2","url":"https://arxiv.org/abs/2605.20774v2","locator":"§§3.3–3.4, 4.1–4.4 and Tables 3–6","what_it_supports":"Reference images for 90 scenes, three rounds per policy and a second physical setup. ACT and SmolVLA share the benchmark.","limit_for_this_question":"The reported spread is across rounds. A task mean does not give the paired scene outcomes or a regional contrast.","lettura_it":"Tre turni sulla stessa scena aiutano a distinguere la variabilità delle prove da quella fra scene."},{"id":"H05","focus":"SO-101","year":"2026","authors_and_groups":"Selvaraj et al. · Armnet","short_label":"ArmnetBench v0.1","version_or_venue":"arXiv 2607.24481v1","url":"https://arxiv.org/abs/2607.24481v1","locator":"§4.3 and Tables 5–6","what_it_supports":"Seven methods across twelve single-arm and bimanual tasks. Strict and more permissive scoring coexist.","limit_for_this_question":"Initial conditions are sampled independently and stop times vary. Equal sample counts cannot establish pairing.","lettura_it":"Lo stesso numero di prove per policy non implica che le posizioni iniziali coincidano."},{"id":"H06","focus":"SO-101","year":"2026","authors_and_groups":"Yu and Qiu · Hiroshima University","short_label":"SO-101 failure and recovery analysis","version_or_venue":"arXiv 2606.08881v2","url":"https://arxiv.org/abs/2606.08881v2","locator":"§§2.3–2.5 and Tables 3 and 6","what_it_supports":"Task-specific adaptation and twenty hardware attempts in each model–task cell. Includes ACT and SmolVLA.","limit_for_this_question":"Independent trials and aggregate task totals leave within-pose outcomes unobserved in these tables.","lettura_it":"Le tabelle distinguono compiti e recuperi. Per confrontare singole pose servono anche gli abbinamenti."},{"id":"H07","focus":"SO-101","year":"2026","authors_and_groups":"Hickok · independent","short_label":"SO-101 Bench","version_or_venue":"arXiv 2610.36420v1","url":"https://arxiv.org/abs/2610.36420v1","locator":"§§3.4 and 5, Figure 6","what_it_supports":"Projects simulated layouts into an overhead view for a 45-layout physical comparison with five systems.","limit_for_this_question":"Rank agreement on these layouts coexists with different absolute rates and wall-clock costs.","lettura_it":"In simulazione e sul braccio fisico lo stesso ordine può accompagnarsi a percentuali diverse."},{"id":"H08","focus":"SO-101","year":"2026","authors_and_groups":"Nguyen et al. · NUS, University of Washington and collaborators","short_label":"RoboColosseum","version_or_venue":"arXiv 2611.02497v1","url":"https://arxiv.org/abs/2611.02497v1","locator":"§§3.2, 4.2–4.4","what_it_supports":"Blinded local comparisons in the open track and a separate adaptation track across robot platforms.","limit_for_this_question":"A cross-track change can include task, robot and training differences. It cannot isolate initial pose.","lettura_it":"Dopo l’adattamento al compito cambia anche l’ordine fra modelli. Annotare sempre quale versione è in prova."},{"id":"M01","focus":"Design","year":"2024","authors_and_groups":"Kress-Gazit et al. · Cornell and Toyota Research Institute","short_label":"Robot Learning as an Empirical Science","version_or_venue":"arXiv 2409.09491v2","url":"https://arxiv.org/abs/2409.09491v2","locator":"§§2.1–2.3 and 4.2, Figure 2","what_it_supports":"Shows how unequal sampling of initial conditions can change a comparison. Recommends matched starts and blinded interleaving.","limit_for_this_question":"This establishes design precedent. The appropriate scene distribution still depends on the application.","lettura_it":"Alternare le policy nella stessa sessione e verificare la configurazione di partenza."},{"id":"M02","focus":"Design","year":"2026","authors_and_groups":"Arkhangelskiy · Positronic Robotics","short_label":"PhAIL","version_or_venue":"arXiv 2605.29710v1","url":"https://arxiv.org/abs/2605.29710v1","locator":"§§3–5 and Appendix G, Tables 2 and 7","what_it_supports":"Compares time-to-success distributions on a Franka FR3. Camera and bin layout affect completion by different amounts.","limit_for_this_question":"Camera and destination placement vary. The comparison targets throughput and timing as well as completion.","lettura_it":"Posizione della camera e destinazione possono cambiare la lettura del risultato. Tenerle fisse nel primo test."},{"id":"M03","focus":"Design","year":"2026","authors_and_groups":"Gläßer et al. · University of Bonn and collaborators","short_label":"Stochastic challenges","version_or_venue":"arXiv 2611.12804v1","url":"https://arxiv.org/abs/2611.12804v1","locator":"§§3.1–3.5, 4–5","what_it_supports":"Defines a sampling distribution over scenes and separates between-scene variation from repeated-run variation.","limit_for_this_question":"The cross-lab method permits independent draws. A local matched design requires its own uncertainty calculation.","lettura_it":"Ripetere una posa e aggiungere pose nuove risponde a due domande diverse."},{"id":"M04","focus":"Design","year":"2026","authors_and_groups":"Liao et al. · University of Minnesota Twin Cities","short_label":"Active real-world factor-based evaluation","version_or_venue":"arXiv 2607.14439v1","url":"https://arxiv.org/abs/2607.14439v1","locator":"§§III–IV, Figure 3","what_it_supports":"Active sampling for a UR5e policy over a design space including 121 object positions, view and height.","limit_for_this_question":"Predictions at untested points rely on the surrogate. The experiment evaluates a different system and graded outcomes.","lettura_it":"Una griglia spaziale è già stata studiata. Separare le pose osservate dalle previsioni sulle altre."},{"id":"M05","focus":"Design","year":"2026","authors_and_groups":"Snyder et al. · Penn, Toyota Research Institute and Princeton","short_label":"Beyond Binary Success · N-SCORE","version_or_venue":"arXiv 2603.13616v1","url":"https://arxiv.org/abs/2603.13616v1","locator":"§V, Figure 2 and Table II","what_it_supports":"Sequential comparisons for bounded progress metrics using simulated and physical evaluation data.","limit_for_this_question":"A stopping rule and metric require explicit assumptions. The procedure cannot restore missing pair identities.","lettura_it":"Se si decide quando fermarsi guardando i risultati, occorre un metodo che tenga conto di quella scelta."},{"id":"M06","focus":"Design","year":"2026","authors_and_groups":"Lee et al. · Korea Institute of Robotics and Technology Convergence","short_label":"Inference budget and success margins","version_or_venue":"doi:10.3390/robotics15110227","url":"https://www.mdpi.com/2218-6581/15/11/227","locator":"Robotics 15(11), 227. §3.2 and confirmation sensitivity analyses","what_it_supports":"Pairs LIBERO episodes within a state and tests a prespecified margin. Reports an overlap with screening and additional disjoint checks.","limit_for_this_question":"The five-point margin belongs to this study. Matching simulation seeds differs from resetting a physical object.","lettura_it":"Fissare prima la differenza che conta. Usare nuove scene per confermare una scelta esplorativa."},{"id":"M07","focus":"Design","year":"2025","authors_and_groups":"Anwar et al. · University of Southern California","short_label":"Active experiment selection","version_or_venue":"CoRL 2025","url":"https://proceedings.mlr.press/v305/anwar25a.html","locator":"CoRL, PMLR 305, 1636–1653. Proceedings abstract and arXiv 2502.09829v1","what_it_supports":"Shares information across tasks to choose which policy and task to evaluate under a cost budget.","limit_for_this_question":"Estimating a task average efficiently does not establish a paired difference within a particular pose stratum.","lettura_it":"Pianificare quali prove aggiungere è una scelta distinta dal peso dei compiti nell’uso previsto."},{"id":"M08","focus":"Design","year":"2026","authors_and_groups":"Khosravi et al. · Georgia Tech, Armnet and MPI for Intelligent Systems","short_label":"DRIVE · deployment regret","version_or_venue":"arXiv 2612.13815v1","url":"https://arxiv.org/abs/2612.13815v1","locator":"§2, Figure 2, §5.4.1 and Scope on p. 8","what_it_supports":"Bounds loss relative to the best candidate during sequential testing. Includes an H05 replay and a distinct live SO-101 switch task.","limit_for_this_question":"The main guarantee assumes independent trials with stable rates. It cannot be assigned directly to dependent, paired regional data.","lettura_it":"Scegliere la policy con la media più alta lascia aperta la domanda su quanto si rischia di perdere."},{"id":"D01","focus":"Benchmarks","year":"2026","authors_and_groups":"Ide et al. · AIST and collaborators","short_label":"Controlled diagnostics for VLA evaluation","version_or_venue":"arXiv 2611.38676v2","url":"https://arxiv.org/abs/2611.38676v2","locator":"§§2–4, especially §4.4 and Eq. 2","what_it_supports":"Estimates changes in pairwise margins across initial states, instruction variants and execution horizons in simulation.","limit_for_this_question":"A margin can change without crossing zero. Resampling variants and resampling base tasks can give different conclusions.","lettura_it":"Un vantaggio può ridursi senza cambiare segno. Distinguiamo il cambio di margine dal sorpasso."},{"id":"D02","focus":"Benchmarks","year":"2026","authors_and_groups":"Jiang et al. · Toyota Technological Institute at Chicago and collaborators","short_label":"What Are We Actually Benchmarking in Robot Manipulation?","version_or_venue":"arXiv 2606.04233v1","url":"https://arxiv.org/abs/2606.04233v1","locator":"§§3–4, especially pp. 5–6","what_it_supports":"Audits five manipulation benchmarks and studies what paired tests can establish from aggregate scores.","limit_for_this_question":"Published marginal rates can be compatible with different joint outcome tables.","lettura_it":"A parità di percentuali possono esserci molte o poche coppie con esiti diversi."},{"id":"D03","focus":"Benchmarks","year":"2026","authors_and_groups":"Zhang et al.","short_label":"VLA-Arena","version_or_venue":"ICML 2026","url":"https://proceedings.mlr.press/v306/zhang26cp.html","locator":"ICML, PMLR 306, 156567–156614. Proceedings abstract","what_it_supports":"Organizes 170 tasks into difficulty levels and varies visual and language perturbations separately.","limit_for_this_question":"This is a design reference. The proceedings abstract supplies no comparable SO-101 pair counts.","lettura_it":"Separare difficoltà del compito, variazione visiva e formulazione dell’istruzione."},{"id":"D04","focus":"Benchmarks","year":"2026","authors_and_groups":"Wang et al. · University of Washington and Ai2","short_label":"RoboCommons","version_or_venue":"arXiv 2612.12064v1","url":"https://arxiv.org/abs/2612.12064v1","locator":"§§III-A–III-D and IV-D–IV-F","what_it_supports":"Constructs executable task families, checks starting states and compares policies across linked variations.","limit_for_this_question":"A family of related scenarios shares structure. Treating every variant as an independent task can overstate coverage.","lettura_it":"Verificare automaticamente la scena prima della prova e conservare il legame con la scena di origine."},{"id":"D05","focus":"Benchmarks","year":"2024","authors_and_groups":"Li et al. · UC San Diego, Stanford, UC Berkeley and Google DeepMind","short_label":"SIMPLER","version_or_venue":"arXiv 2405.05941v1","url":"https://arxiv.org/abs/2405.05941v1","locator":"§§III-B and IV, Figures 2 and 5","what_it_supports":"Compares simulation and hardware using score correlation and the size of ranking violations.","limit_for_this_question":"The metric checks correspondence for a specific setup and does not calibrate absolute SO-101 success.","lettura_it":"Per valutare una simulazione conta anche l’ampiezza degli errori di ordinamento."},{"id":"X01","focus":"Execution","year":"2026","authors_and_groups":"Wen et al. · NUS, NTU, Stanford and NVIDIA","short_label":"VLALagBench","version_or_venue":"arXiv 2611.03103v2","url":"https://arxiv.org/abs/2611.03103v2","locator":"§§3.5–3.6 and 4.2–4.4","what_it_supports":"Manipulates inference delay and compares synchronous and asynchronous execution under different task dynamics.","limit_for_this_question":"Changing timing with the policy would confound a position comparison. Moving targets need separate tests.","lettura_it":"Fissare l’esecuzione sincrona e misurare i ritardi. Il confronto asincrono richiede una prova separata."},{"id":"X02","focus":"Execution","year":"2026","authors_and_groups":"Han and Choi · Cheongju University","short_label":"ROEP","version_or_venue":"doi:10.3390/s26154757","url":"https://www.mdpi.com/1424-8220/26/15/4757","locator":"Sensors 26(15), 4757. §§3.1–3.4","what_it_supports":"Checks runtime alignment and repeated clean runs before interpreting perturbations in LIBERO.","limit_for_this_question":"These checks support interpretation within a simulator. Hardware still needs an independent preflight.","lettura_it":"Controllare l’interfaccia fra modello e robot prima di interpretare i fallimenti."},{"id":"X03","focus":"Execution","year":"2026","authors_and_groups":"Han et al. · Soochow University","short_label":"Capability regions for handoff state selection","version_or_venue":"arXiv 2612.03777v1","url":"https://arxiv.org/abs/2612.03777v1","locator":"Abstract, Figure 1 and execution definition on p. 3","what_it_supports":"Scores possible gripper handoff poses using grasp outcomes after verified arrival in simulated scenes.","limit_for_this_question":"Conditioning on arrival targets a stage of execution. A successful handoff and a successful full attempt answer different questions.","lettura_it":"Una presa dopo l’avvicinamento riuscito misura una fase. Per scegliere la policy serve anche il risultato dall’inizio."}]}</script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const {rows,sources}=JSON.parse(byId('data').textContent);
+const cells=axis=>rows.filter(r=>r.axis===axis);
+const layouts=cells('layout');
+const sum=(items,key)=>items.reduce((a,r)=>a+Number(r[key]),0);
+const format=(v,d=2)=>v.toLocaleString('it-IT',{maximumFractionDigits:d});
+const pct=(v,d=2)=>format(100*v,d)+'%';
+const verdict=gap=>Math.abs(gap)<1e-10?'Le due medie coincidono.':
+    (gap>0?'SmolVLA':'ACT')+' precede '+(gap>0?'ACT':'SmolVLA')+' di '+format(100*Math.abs(gap))+
+    (Math.abs(Math.abs(gap)-.01)<1e-10?' punto percentuale.':' punti percentuali.');
+function el(tag,css,content){
+    const node=document.createElement(tag);
+    if(css)node.className=css;
+    if(content!==undefined)node.textContent=content;
+    return node;
+}
+function draw(conditional){
+    for(const id of ['all','start'])byId(id).setAttribute('aria-pressed',String((id==='start')===conditional));
+    const a=sum(layouts,'act'),s=sum(layouts,'smolvla'),n=sum(layouts,'n_each');
+    const m=conditional?sum(layouts,'smolvla_started'):n;
+    byId('srate').textContent=pct(s/m);
+    byId('arate').textContent=pct(a/n);
+    byId('scount').textContent=s+' su '+m;
+    byId('acount').textContent=a+' su '+n;
+    byId('delta').textContent=verdict(s/m-a/n);
+    byId('question').textContent=conditional?
+       'Stiamo confrontando prove selezionate in modo diverso. Per SmolVLA spariscono 94 mancate partenze. Per ACT restano tutti i tentativi.':
+       'Nel lavoro assegnato, anche le 94 mancate partenze di SmolVLA contano come insuccessi. Entrambe le policy hanno 200 tentativi.';
+    byId('caption').textContent=conditional?
+       'Dopo la partenza, SmolVLA ha una percentuale più alta in 5 scene su 10. I numeri di prove variano da una scena all’altra.':
+       'ACT è avanti in 9 scene. In N04 le due policy sono pari. Cambiare il peso delle scene da solo non può portare SmolVLA in testa in questo campione.';
+    byId('chart').replaceChildren();
+    byId('counts').replaceChildren();
+    for(const r of layouts){
+        const x=100*r.smolvla/(conditional?r.smolvla_started:r.n_each), y=100*r.act/r.n_each;
+        const row=el('div','pointrow'),track=el('div','track');
+        const line=el('span','span'),p=el('i','shape'),q=el('i','shape b');
+        line.style.left=Math.min(x,y)+'%';line.style.width=Math.abs(x-y)+'%';
+        p.style.left=x+'%';q.style.left=y+'%';
+        if(x===y){p.style.top='28%';q.style.top='72%'}
+        track.append(line,p,q);track.setAttribute('aria-hidden','true');
+        const nums=el('div','nums');
+        nums.append(el('b','green',format(x,1)),el('b','red',format(y,1)));
+        row.append(el('span','pid',r.cell),track,nums);
+        byId('chart').append(row);
+        const tr=el('tr');
+        for(const v of [r.cell,r.n_each,r.smolvla_started,r.smolvla,r.act])tr.append(el('td','',v));
+        byId('counts').append(tr);
+    }
+}
+byId('all').onclick=()=>draw(false);byId('start').onclick=()=>draw(true);draw(false);
+function groupRate(group,policy){
+    const items=cells('task').filter(r=>r.group===group);
+    const k=items.reduce((a,r)=>a+Math.round(r[policy]*r.n_each),0);
+    return k/sum(items,'n_each');
+}
+function scenario(id,prefix){
+    const w=byId(id).value/byId(id).max;
+    byId(id).setAttribute('aria-valuetext',pct(w));
+    byId(prefix+'share').textContent=pct(w);
+    const rate=policy=>{
+        const values=id==='novel'?cells('novelty').map(r=>r[policy]/100):
+            [groupRate('other',policy),groupRate('counting',policy)];
+        return (1-w)*values[0]+w*values[1];
+    };
+    const s=rate('smolvla'),a=rate('act');
+    const scores=byId(prefix+'score');
+    scores.replaceChildren();
+    for(const [name,value,css] of [['SmolVLA',s,'green'],['ACT',a,'red']]){
+        const row=el('p','pair small '+css);
+        row.append(el('b','',name),el('b','',pct(value)));
+        const bar=el('div','scale'),fill=el('span',css==='red'?'b':'');
+        fill.style.width=100*value+'%';bar.append(fill);bar.style.marginBottom='9px';scores.append(row,bar);
+    }
+    scores.append(el('p','verdict',verdict(s-a)));
+    if(id==='counting')for(const [k,v] of [['original',330],['tie',750]])
+        byId(k).setAttribute('aria-pressed',String(Number(byId(id).value)===v));
+}
+for(const [id,prefix] of [['novel','n'],['counting','c']]){
+    byId(id).oninput=()=>scenario(id,prefix);scenario(id,prefix);
+}
+for(const [k,v] of [['original',330],['tie',750]])byId(k).onclick=()=>{byId('counting').value=v;scenario('counting','c')};
+let category='*';
+function filterSources(){
+    const query=byId('search').value.toLowerCase().trim();
+    const found=sources.filter(r=>(category==='*'||r.focus===category)&&Object.values(r).join(' ').toLowerCase().includes(query));
+    byId('found').textContent=found.length?found.length+' su '+sources.length+' · Apri il titolo per leggere la fonte':'Nessuna fonte trovata. Cambia parola o seleziona Tutte.';
+    byId('list').replaceChildren();
+    for(const r of found){
+        const card=el('article','ref'),link=el('a','',r.short_label+' ↗');
+        link.href=r.url;link.target='_blank';link.rel='noopener noreferrer';
+        card.append(el('div','tag',r.id+'  /  '+r.year),link,el('div','muted',r.authors_and_groups),
+            el('p','',r.lettura_it),el('div','meta muted',r.version_or_venue+' · '+r.locator));
+        byId('list').append(card);
+    }
+}
+for(const b of document.querySelectorAll('[data-cat]'))b.onclick=()=>{
+    category=b.dataset.cat;
+    for(const item of document.querySelectorAll('[data-cat]'))item.setAttribute('aria-pressed',String(item===b));
+    filterSources();
+};
+byId('search').oninput=filterSources;filterSources();
+
+</script>
+</body></html>
