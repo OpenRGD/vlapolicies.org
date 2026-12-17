@@ -4,6 +4,7 @@
 
 | ID | Question | Evidence | Date |
 | --- | --- | --- | --- |
+| [VLA-POLICIES-01F.1](01f1-local-evidence/) | Which evidence can we recover without contacting the robot? | Offline archive verification, bounded Linux inventory and synthetic tests | 2026-12-18 |
 | [VLA-POLICIES-01F](01f-pilot-readiness/) | What must the SO-101 lab verify before a paired pilot? | Evidence review, offline rehearsal, time budget and open prerequisites | 2026-12-18 |
 | [VLA-POLICIES-01E](01e-adaptive-design/) | When can an early stop preserve the final policy choice? | Numerical replication, adaptive design comparison and open independent review | 2026-12-17 |
 | [VLA-POLICIES-01D](01d-experimental-efficiency/) | How do paired disagreements and session costs change the required budget? | Synthetic design comparison, sample-size analysis and critical review | 2026-12-17 |
