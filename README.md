@@ -6,6 +6,14 @@ This public research archive from [OpenRGD](https://openrgd.org/vla) examines ho
 
 ## Latest study
 
+[**What can one recorded episode tell us about motion?**](researches/01f2-offline-trajectories/) · 23 December 2026
+
+Two synthetic traces have the same endpoints and path length. One has 339 unchanged intervals out of 447, the other only 15. The offline analysis separates stored changes, nominal derivatives and questions that require an independent physical reference.
+
+[Quaderno 01F.2 in italiano](researches/01f2-offline-trajectories/#quaderno-in-italiano) · [Guida per Fedora](researches/01f2-offline-trajectories/operator.it.md)
+
+## Local evidence recovery
+
 [**Which SO-101 evidence can we recover without contacting the robot?**](researches/01f1-local-evidence/) · 18 December 2026
 
 The offline reader checks candidate calibration files, dataset metadata, software versions, model files and historical references. The public examples use temporary fixtures. Matching an archived file can establish its provenance only as far as the reference itself is trusted. The physical pilot remains open.
@@ -62,7 +70,7 @@ In a comparison of π₀.₅ and Wall-X, changing the share of precision placeme
 
 ## Reproduce the analyses
 
-From the repository root, run these commands with Python 3.9 or later. All seven scripts use the standard library and run offline. The 01F.1 file checks require Linux. Keep the preceding studies in place for the later ones. For 01C through 01E, append `--quick` to skip regenerating the Monte Carlo counts.
+From the repository root, run these commands with Python 3.9 or later. All eight default reproductions use the standard library and run offline. The 01F.1 file checks require Linux. Optional 01F.2 Parquet tests require Linux and an existing PyArrow installation. Keep the preceding studies in place for the later ones. For 01C through 01E, append `--quick` to skip regenerating the Monte Carlo counts.
 
 ```sh
 python3 researches/01a-so101-task-mix/reproduce.py
@@ -72,6 +80,7 @@ python3 -B researches/01d-experimental-efficiency/reproduce.py --workers 4
 python3 -B researches/01e-adaptive-design/reproduce.py --workers 4
 python3 -B researches/01f-pilot-readiness/reproduce.py
 python3 -B researches/01f1-local-evidence/reproduce.py
+python3 -B -S researches/01f2-offline-trajectories/reproduce.py
 ```
 
 For background on the robot and its evaluation protocol, see the [OpenRGD SO-101 evaluation](https://openrgd.org/lerobot/so101-evaluation). Each note identifies which results come from other authors, which calculations we performed and which experiments remain proposals.
