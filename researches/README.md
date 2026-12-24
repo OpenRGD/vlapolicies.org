@@ -4,6 +4,7 @@
 
 | ID | Question | Evidence | Date |
 | --- | --- | --- | --- |
+| [VLA-POLICIES-01F.4](01f4-response-dynamics/) | Can four different responses share the same correlation peak? | Eight synthetic cases, forward prediction errors and offline reader checks | 2026-12-24 |
 | [VLA-POLICIES-01F.3](01f3-acquisition-provenance/) | Can an action–state correlation peak locate a delay? | Two pinned LeRobot source selections, synthetic counterexamples and a Parquet round trip | 2026-12-24 |
 | [VLA-POLICIES-01F.2](01f2-offline-trajectories/) | What can one recorded episode tell us about motion? | Six synthetic controls, nominal differences and an offline Parquet reader | 2026-12-23 |
 | [VLA-POLICIES-01F.1](01f1-local-evidence/) | Which evidence can we recover without contacting the robot? | Offline archive verification, bounded Linux inventory and synthetic tests | 2026-12-18 |
