@@ -4,6 +4,7 @@
 
 | ID | Question | Evidence | Date |
 | --- | --- | --- | --- |
+| [VLA-POLICIES-01F.3](01f3-acquisition-provenance/) | Can an action–state correlation peak locate a delay? | Two pinned LeRobot source selections, synthetic counterexamples and a Parquet round trip | 2026-12-24 |
 | [VLA-POLICIES-01F.2](01f2-offline-trajectories/) | What can one recorded episode tell us about motion? | Six synthetic controls, nominal differences and an offline Parquet reader | 2026-12-23 |
 | [VLA-POLICIES-01F.1](01f1-local-evidence/) | Which evidence can we recover without contacting the robot? | Offline archive verification, bounded Linux inventory and synthetic tests | 2026-12-18 |
 | [VLA-POLICIES-01F](01f-pilot-readiness/) | What must the SO-101 lab verify before a paired pilot? | Evidence review, offline rehearsal, time budget and open prerequisites | 2026-12-18 |

@@ -1,0 +1,55 @@
+{
+  "aug_main": {
+    "revision": "4aaff99be4a1d81568c08c8f0296b41b40c99ec4",
+    "sha256": {
+      "pyproject.toml": "d67a60c007eeb4401b29818d99a6ad94aa28c1f10beabdcf77c4da5d97f8e326",
+      "src/lerobot/configs/dataset.py": "64fed1297b80056596f0c4bff4e609055dd416a6f3722b5a3658b32338154ae5",
+      "src/lerobot/datasets/dataset_writer.py": "319f4efb53e892ceeb439aae6d25209d14564e3dc91134c7cc2c6c0b5e71ebc5",
+      "src/lerobot/datasets/feature_utils.py": "03b308e431da9a38fcd24a984a1d95d98e923591ea26ee74e087f4a2d9f2e342",
+      "src/lerobot/datasets/image_writer.py": "54cad218c99caad105ea8738507ee87fc8c2858832d31aa5b21d324c97360631",
+      "src/lerobot/datasets/io_utils.py": "af08c7875f34f8469f80c4fd903af12971d6fa96c179be984887b93ef2f6f91c",
+      "src/lerobot/datasets/lerobot_dataset.py": "3bae0364eaaf83c282aa293776e3f91232ae0cf8f4bd2aa5b716f9b4268795b3",
+      "src/lerobot/motors/feetech/feetech.py": "0460413cd6a641cede015ac19ac53d2cfe9c343af1bd18ed74e1951229f64ff2",
+      "src/lerobot/motors/feetech/tables.py": "71f7f7beb17169781bd26a33b165ed4c5c3df7b9c477d36860f9d6011eb00428",
+      "src/lerobot/motors/motors_bus.py": "6ce6109e32590ac2830f6995d13bb478b1a984695cc9ca59c0763ff091666393",
+      "src/lerobot/processor/converters.py": "8784392d9cb12677d243bc04d596d5c507f116365418cc38885186e7992fa8dc",
+      "src/lerobot/processor/factory.py": "6487d20a83b05021ae251370cb61aa6c7c2b51db2f7ce7a401025168e4c18439",
+      "src/lerobot/processor/pipeline.py": "1a578cd7e4534e4cf4a09516417f6a5f3d328e45c4ce15f0f4b2ffaf17cb3a73",
+      "src/lerobot/robots/so_follower/config_so_follower.py": "65eecfc4eed9239abf65015e6b89cf0a1cb7d3bc34e5971eb83a034ac166d4f4",
+      "src/lerobot/robots/so_follower/so_follower.py": "debe2661e7e44761a74f7cb6aaa83838a0771f91d86f80f42fa822ebb9cdd74b",
+      "src/lerobot/scripts/lerobot_record.py": "9ab82da5b60dd8c928e9d47bba1665d2b9c9f3cdfb67daa04eaeb8ee5782196a",
+      "src/lerobot/teleoperators/so_leader/config_so_leader.py": "2c301ca60995ed11c5ef228956712fbeecd24d3c0d46d87e84bc66bf93dc60ab",
+      "src/lerobot/teleoperators/so_leader/so_leader.py": "7f16325a61e0fa27e8f7a0ea3ef282a952d6c63bcc1fb589dfa458d7705b799d",
+      "src/lerobot/utils/constants.py": "f8e5808b571bdf0dd77eb8a535ed940c0a23344131d50e3b4de91fe6966aca9d",
+      "src/lerobot/utils/cycle_timer.py": "7d64face534e1bb4320414c2aa75af6e965b2e3480a7a464a3136e7c03b8036c",
+      "src/lerobot/utils/feature_utils.py": "53d503b8f0eda6e40be90e39504c2949f07b526a6e079d74390893be967aef19",
+      "src/lerobot/utils/robot_utils.py": "f1519aca7ad1563112bbc45bdfb4d980ffe786feaba5ee1fb042a5ec0a2e1fb9"
+    }
+  },
+  "tag_061": {
+    "revision": "7e241bd630a3719a56157a497ce5d08f244784f1",
+    "sha256": {
+      "pyproject.toml": "3c2ce5b32fe48ef3c8c879c38e27fa52555074003957c9913d6b071a68f9eee2",
+      "src/lerobot/configs/dataset.py": "64fed1297b80056596f0c4bff4e609055dd416a6f3722b5a3658b32338154ae5",
+      "src/lerobot/datasets/dataset_writer.py": "319f4efb53e892ceeb439aae6d25209d14564e3dc91134c7cc2c6c0b5e71ebc5",
+      "src/lerobot/datasets/feature_utils.py": "928369cff50f0d663a125abfc67683ccbae0e552ed2eb22edde9e6bcff2aef81",
+      "src/lerobot/datasets/image_writer.py": "54cad218c99caad105ea8738507ee87fc8c2858832d31aa5b21d324c97360631",
+      "src/lerobot/datasets/io_utils.py": "af08c7875f34f8469f80c4fd903af12971d6fa96c179be984887b93ef2f6f91c",
+      "src/lerobot/datasets/lerobot_dataset.py": "07523e2a4f9c53b6a96df9255ad131ee30e707fd8610ec9d2178d3741023ae3a",
+      "src/lerobot/motors/feetech/feetech.py": "0460413cd6a641cede015ac19ac53d2cfe9c343af1bd18ed74e1951229f64ff2",
+      "src/lerobot/motors/feetech/tables.py": "71f7f7beb17169781bd26a33b165ed4c5c3df7b9c477d36860f9d6011eb00428",
+      "src/lerobot/motors/motors_bus.py": "6ce6109e32590ac2830f6995d13bb478b1a984695cc9ca59c0763ff091666393",
+      "src/lerobot/processor/converters.py": "58631717e8579741db68b670ad76e03fdb8f83b9ed2a86ebbeba5f1cb95658cd",
+      "src/lerobot/processor/factory.py": "6487d20a83b05021ae251370cb61aa6c7c2b51db2f7ce7a401025168e4c18439",
+      "src/lerobot/processor/pipeline.py": "a4d842ff4d123e74991d06c728d4a2fc12634f443aa52cb047a47d63dc269252",
+      "src/lerobot/robots/so_follower/config_so_follower.py": "65eecfc4eed9239abf65015e6b89cf0a1cb7d3bc34e5971eb83a034ac166d4f4",
+      "src/lerobot/robots/so_follower/so_follower.py": "debe2661e7e44761a74f7cb6aaa83838a0771f91d86f80f42fa822ebb9cdd74b",
+      "src/lerobot/scripts/lerobot_record.py": "ea53ad1dca8a3c60e3aa2e15993466c4a59c6c9f2197fceadaf034e3ee0c128c",
+      "src/lerobot/teleoperators/so_leader/config_so_leader.py": "2c301ca60995ed11c5ef228956712fbeecd24d3c0d46d87e84bc66bf93dc60ab",
+      "src/lerobot/teleoperators/so_leader/so_leader.py": "7f16325a61e0fa27e8f7a0ea3ef282a952d6c63bcc1fb589dfa458d7705b799d",
+      "src/lerobot/utils/constants.py": "966887445ea327a72724602b625650212a4c85148ab516e0784a41f167687e73",
+      "src/lerobot/utils/feature_utils.py": "53d503b8f0eda6e40be90e39504c2949f07b526a6e079d74390893be967aef19",
+      "src/lerobot/utils/robot_utils.py": "f1519aca7ad1563112bbc45bdfb4d980ffe786feaba5ee1fb042a5ec0a2e1fb9"
+    }
+  }
+}
