@@ -4,6 +4,17 @@
 
 This public research archive from [OpenRGD](https://openrgd.org/vla) examines how the choice of a vision-language-action (VLA) policy depends on the work a robot will do. Each note pairs its conclusion with the observations, assumptions and calculations behind it.
 
+## OpenRGD ecosystem
+
+This research archive asks how task demands and observation conditions affect policy choice. It complements, rather than replaces, the model taxonomy and predictive-action research of the World Action Models programme. The archive keeps offline analysis, synthetic controls and physical evaluation distinct.
+
+- [OpenRGD Ecosystem](https://openrgd.org/ecosystem) — technical standards, related research projects and authoritative source references.
+- [Italia Robotica — ecosystem (Italian)](https://italiarobotica.it/ecosistema-openrgd) — the applied research and laboratory perspective.
+- [World Action Model research](https://worldactionmodel.org/) — predictive action selection and experimental design.
+- [SimToReal](https://simtoreal.org/) — questions about simulation and physical transfer.
+
+These contextual references do not establish policy superiority, physical pilot readiness or scientific validation. Cite the particular study and its limitations.
+
 ## Latest study
 
 [**Can four different responses share the same correlation peak?**](researches/01f4-response-dynamics/) · 24 December 2026
