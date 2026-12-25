@@ -17,6 +17,14 @@ These contextual references do not establish policy superiority, physical pilot 
 
 ## Latest study
 
+[**Can different joint responses produce identical recorded data?**](researches/01f5-shared-dynamics/) · 25 December 2026
+
+Two different simulated responses produce exactly the same observations on a sequence of small steps. Nine constructed cases compare shared and individual parameters, fractional delays and output rounding.
+
+[Quaderno 01F.5 in italiano](researches/01f5-shared-dynamics/quaderno.it.md) · [Synthetic results](researches/01f5-shared-dynamics/synthetic.csv)
+
+## Offline response dynamics
+
 [**Can four different responses share the same correlation peak?**](researches/01f4-response-dynamics/) · 24 December 2026
 
 Four constructed responses peak three samples later. Checking prediction errors on later blocks distinguishes the four matched controls. Two different queue placements remain indistinguishable, even with zero prediction error.
@@ -97,7 +105,7 @@ In a comparison of π₀.₅ and Wall-X, changing the share of precision placeme
 
 ## Reproduce the analyses
 
-From the repository root, run these commands with Python 3.9 or later. All ten default reproductions use the standard library and run offline. The 01F.1 file checks require Linux. Optional 01F.3 source tests use separate upstream trees, and its Parquet checks also need NumPy, Datasets and PyArrow. Optional 01F.2 and 01F.4 Parquet tests require Linux and an existing PyArrow installation. Keep the preceding studies in place for the later ones. For 01C through 01E, append `--quick` to skip regenerating the Monte Carlo counts.
+From the repository root, run these commands with Python 3.9 or later. All eleven default reproductions use the standard library and run offline. The 01F.1 file checks require Linux. Optional 01F.3 source tests use separate upstream trees, and its Parquet checks also need NumPy, Datasets and PyArrow. Optional 01F.2, 01F.4 and 01F.5 Parquet tests require Linux and an existing PyArrow installation. Keep the preceding studies in place for the later ones. For 01C through 01E, append `--quick` to skip regenerating the Monte Carlo counts.
 
 ```sh
 python3 researches/01a-so101-task-mix/reproduce.py
@@ -110,6 +118,7 @@ python3 -B researches/01f1-local-evidence/reproduce.py
 python3 -B -S researches/01f2-offline-trajectories/reproduce.py
 python3 -I -B -S researches/01f3-acquisition-provenance/reproduce.py
 python3 -I -B -S researches/01f4-response-dynamics/reproduce.py
+python3 -I -B -S researches/01f5-shared-dynamics/reproduce.py
 ```
 
 For background on the robot and its evaluation protocol, see the [OpenRGD SO-101 evaluation](https://openrgd.org/lerobot/so101-evaluation). Each note identifies which results come from other authors, which calculations we performed and which experiments remain proposals.
