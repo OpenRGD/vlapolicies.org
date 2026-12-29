@@ -1,0 +1,7 @@
+case,rms_q,r1_all,r1_within,r1_local_center,positive,negative,turns,d_plus_eighth_rms_q,closest_gain,closest_rms_q,max_block_share,blocks90
+matched,0.0,,,,,,,,,,,
+level_noise,0.5722662,-0.5264887,-0.5397183,-0.543673,,,,,,,,
+block_drift,0.3554688,0.8789326,1.0,,,,,,,,,
+drift_plus_noise,0.6751013,-0.148846,-0.1209413,-0.543673,,,,,,,,
+one_turn,,,,,224,223,1,0.08682245,0.55,0.04517311,0.7999942,2
+many_turns,,,,,224,223,248,0.84346,0.575,0.4454274,0.04893267,25
