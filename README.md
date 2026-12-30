@@ -17,6 +17,14 @@ These contextual references do not establish policy superiority, physical pilot 
 
 ## Latest study
 
+[**Can the previous residual help predict the next increment?**](researches/01f7-residual-predictability/) · 30 December 2026
+
+A correction using the most recent measured state reduces the error by 29.1% on a synthetic series with persistent disturbances. The benefit disappears when new states are withheld. Seven examples compare four responses and a control without updates.
+
+[Quaderno 01F.7 in italiano](researches/01f7-residual-predictability/quaderno.it.md) · [Synthetic results](researches/01f7-residual-predictability/synthetic.csv)
+
+## Residual structure and excitation coverage
+
 [**How much can residuals tell us about a shared response?**](researches/01f6-residual-coverage/) · 29 December 2026
 
 A correct simulated response leaves either positive or negative residual correlation under two recording perturbations. Reordering the same input changes increases the separation of two nearby models by a factor of 9.86.
@@ -113,7 +121,7 @@ In a comparison of π₀.₅ and Wall-X, changing the share of precision placeme
 
 ## Reproduce the analyses
 
-From the repository root, run these commands with Python 3.9 or later. All twelve default reproductions use the standard library and run offline. The 01F.1 file checks require Linux. Optional 01F.3 source tests use separate upstream trees, and its Parquet checks also need NumPy, Datasets and PyArrow. Optional 01F.2, 01F.4, 01F.5 and 01F.6 Parquet tests require Linux and an existing PyArrow installation. Keep the preceding studies in place for the later ones. For 01C through 01E, append `--quick` to skip regenerating the Monte Carlo counts.
+From the repository root, run these commands with Python 3.9 or later. All thirteen default reproductions use the standard library and run offline. The 01F.1 file checks require Linux. Optional 01F.3 source tests use separate upstream trees, and its Parquet checks also need NumPy, Datasets and PyArrow. Optional 01F.2, 01F.4, 01F.5, 01F.6 and 01F.7 Parquet tests require Linux and an existing PyArrow installation. Keep the preceding studies in place for the later ones. For 01C through 01E, append `--quick` to skip regenerating the Monte Carlo counts.
 
 ```sh
 python3 researches/01a-so101-task-mix/reproduce.py
@@ -128,6 +136,7 @@ python3 -I -B -S researches/01f3-acquisition-provenance/reproduce.py
 python3 -I -B -S researches/01f4-response-dynamics/reproduce.py
 python3 -I -B -S researches/01f5-shared-dynamics/reproduce.py
 python3 -I -B -S researches/01f6-residual-coverage/reproduce.py
+python3 -I -B -S researches/01f7-residual-predictability/reproduce.py
 ```
 
 For background on the robot and its evaluation protocol, see the [OpenRGD SO-101 evaluation](https://openrgd.org/lerobot/so101-evaluation). Each note identifies which results come from other authors, which calculations we performed and which experiments remain proposals.
