@@ -17,6 +17,14 @@ These contextual references do not establish policy superiority, physical pilot 
 
 ## Latest study
 
+[**How far does a residual correction help?**](researches/01f8-hybrid-horizons/) · 30 December 2026
+
+Six synthetic controls separate forecast horizon, future command information and observation frequency. In the hybrid example, relative error at twelve steps changes from 1.0000 with the last command held to 0.1977 when the future commands are supplied for diagnostic replay.
+
+[Quaderno 01F.8 in italiano](researches/01f8-hybrid-horizons/quaderno.it.md) · [Synthetic results](researches/01f8-hybrid-horizons/synthetic.csv)
+
+## Residual predictability
+
 [**Can the previous residual help predict the next increment?**](researches/01f7-residual-predictability/) · 30 December 2026
 
 A correction using the most recent measured state reduces the error by 29.1% on a synthetic series with persistent disturbances. The benefit disappears when new states are withheld. Seven examples compare four responses and a control without updates.

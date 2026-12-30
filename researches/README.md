@@ -4,6 +4,7 @@
 
 | ID | Question | Evidence | Date |
 | --- | --- | --- | --- |
+| [VLA-POLICIES-01F.8](01f8-hybrid-horizons/) | How far does a residual correction help? | Four response models, six synthetic controls and separate forecast and observation schedules | 2026-12-30 |
 | [VLA-POLICIES-01F.7](01f7-residual-predictability/) | Can the previous residual help predict the next increment? | Four response models, seven synthetic cases and a control without state updates | 2026-12-30 |
 | [VLA-POLICIES-01F.6](01f6-residual-coverage/) | How much can residuals tell us about a shared response? | Four synthetic residual cases, two input orderings and offline coverage checks | 2026-12-29 |
 | [VLA-POLICIES-01F.5](01f5-shared-dynamics/) | Can different joint responses produce identical recorded data? | Nine synthetic cases, eight model comparisons and interpolation bounds | 2026-12-25 |
